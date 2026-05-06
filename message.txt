@@ -1,0 +1,3059 @@
+--[[
+	This file was generated with Fatchoi v1.0.6.
+	discord = discord.gg/fatchoi;
+	time_taken = 15.122979899999336;
+]]
+
+local Players1 = game:GetService("Players")
+game:GetService("UserInputService")
+Players1.PlayerAdded:Connect(function(arg1_1)
+        arg1_1.CharacterAdded:Wait()
+        arg1_1:IsInGroup(284561063)
+        arg1_1:FindFirstChild("PlayerGui")
+    task.wait()
+        arg1_1:FindFirstChild("PlayerGui")
+    local var19 = Instance.new("ScreenGui", arg1_1.PlayerGui)
+    var19.Name = "13stCripz_ACCESS"
+    var19.ResetOnSpawn = false
+    local var21 = Instance.new("ImageButton", var19)
+    var21.Size = UDim2.new(0, 60, 0, 60)
+    var21.Position = UDim2.new(0, 20, 0.5, -30)
+    var21.Image = "rbxassetid://71753429834837"
+    var21.BackgroundTransparency = 1
+    local var27 = Instance.new("Frame", var19)
+    var27.Size = UDim2.new(0, 800, 0, 500)
+    var27.Position = UDim2.new(0.5, -400, 0.5, -250)
+    var27.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+    var27.Visible = false
+    var27.Active = true
+    Instance.new("UICorner", var27)
+    var27.InputBegan:Connect(function(arg1_2)
+            local _ = arg1_2.UserInputType
+        local _ = Enum.UserInputType.MouseButton1
+    end)
+    var27.InputChanged:Connect(function(arg1_3)
+            local _ = arg1_3.UserInputType
+        local _ = Enum.UserInputType.MouseMovement
+    end)
+    game:GetService("RunService").Heartbeat:Connect(function()
+    end)
+    local var52 = Instance.new("Frame", var27)
+    var52.Size = UDim2.new(1, 0, 0, 50)
+    var52.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+    Instance.new("UICorner", var52)
+    local var60 = Instance.new("TextLabel", var52)
+    var60.Text = "13stCripz INSTANT ACCESS"
+    var60.Size = UDim2.new(1, -10, 1, 0)
+    var60.Position = UDim2.new(0, 10, 0, 0)
+    var60.TextColor3 = Color3.fromRGB(255, 0, 0)
+    var60.Font = Enum.Font.GothamBold
+    var60.TextScaled = true
+    var60.BackgroundTransparency = 1
+    local var70 = Instance.new("Frame", var52)
+    var70.AnchorPoint = Vector2.new(1, 0)
+    var70.Position = UDim2.new(1, -10, 0, 0)
+    var70.Size = UDim2.new(0, 180, 1, 0)
+    var70.BackgroundTransparency = 1
+    local var78 = Instance.new("ImageLabel", var70)
+    var78.Size = UDim2.new(0, 40, 0, 40)
+    var78.Position = UDim2.new(0, 0, 0, 5)
+    var78.BackgroundTransparency = 1
+    var78.Image = Players1:GetUserThumbnailAsync(arg1_1.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size100x100)
+    local var91 = Instance.new("TextLabel", var70)
+    var91.Text = arg1_1.Name
+    var91.Position = UDim2.new(0, 50, 0, 0)
+    var91.Size = UDim2.new(0, 120, 0.5, 0)
+    var91.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var91.Font = Enum.Font.GothamBold
+    var91.TextScaled = true
+    var91.BackgroundTransparency = 1
+    local var102 = Instance.new("TextLabel", var70)
+    var102.Text = "holders"
+    var102.Position = UDim2.new(0, 50, 0.5, 0)
+    var102.Size = UDim2.new(0, 120, 0.5, 0)
+    var102.TextColor3 = Color3.fromRGB(180, 180, 180)
+    var102.Font = Enum.Font.Gotham
+    var102.TextScaled = true
+    var102.BackgroundTransparency = 1
+    local var112 = Instance.new("Frame", var27)
+    var112.Size = UDim2.new(0, 220, 1, -50)
+    var112.Position = UDim2.new(0, 0, 0, 50)
+    var112.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+    Instance.new("UICorner", var112)
+    local var122 = Instance.new("TextLabel", var112)
+    var122.Text = "ONLINE:"
+    var122.Size = UDim2.new(1, 0, 0, 40)
+    var122.Font = Enum.Font.GothamBold
+    var122.TextScaled = true
+    var122.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var122.BackgroundTransparency = 1
+    local var130 = Instance.new("ScrollingFrame", var112)
+    var130.Size = UDim2.new(1, 0, 1, -50)
+    var130.Position = UDim2.new(0, 0, 0, 50)
+    var130.BackgroundTransparency = 1
+    var130.CanvasSize = UDim2.new(0, 0, 0, 0)
+    Instance.new("UIListLayout", var130).Padding = UDim.new(0, 6)
+    for k142, val142 in pairs(var130:GetChildren()) do
+        val142:IsA("TextLabel")
+        val142:Destroy()
+    end
+    for k148, val148 in pairs(Players1:GetPlayers()) do
+        local var150 = Instance.new("TextLabel", var130)
+        var150.Text = "• " .. val148.Name
+        var150.Size = UDim2.new(1, -10, 0, 25)
+        var150.TextColor3 = Color3.fromRGB(255, 255, 255)
+        var150.Font = Enum.Font.Gotham
+        var150.TextScaled = true
+        var150.BackgroundTransparency = 1
+    end
+    Players1.PlayerAdded:Connect(function()
+        for k162, val162 in pairs(var130:GetChildren()) do
+            val162:IsA("TextLabel")
+            val162:Destroy()
+        end
+        for k168, val168 in pairs(Players1:GetPlayers()) do
+            local var170 = Instance.new("TextLabel", var130)
+            var170.Text = "• " .. val168.Name
+            var170.Size = UDim2.new(1, -10, 0, 25)
+            var170.TextColor3 = Color3.fromRGB(255, 255, 255)
+            var170.Font = Enum.Font.Gotham
+            var170.TextScaled = true
+            var170.BackgroundTransparency = 1
+        end
+    end)
+    Players1.PlayerRemoving:Connect(function()
+        for k183, val183 in pairs(var130:GetChildren()) do
+            val183:IsA("TextLabel")
+            val183:Destroy()
+        end
+        for k189, val189 in pairs(Players1:GetPlayers()) do
+            local var191 = Instance.new("TextLabel", var130)
+            var191.Text = "• " .. val189.Name
+            var191.Size = UDim2.new(1, -10, 0, 25)
+            var191.TextColor3 = Color3.fromRGB(255, 255, 255)
+            var191.Font = Enum.Font.Gotham
+            var191.TextScaled = true
+            var191.BackgroundTransparency = 1
+        end
+    end)
+    local var202 = Instance.new("ScrollingFrame", var27)
+    var202.Position = UDim2.new(0, 230, 0, 60)
+    var202.Size = UDim2.new(1, -240, 1, -70)
+    var202.BackgroundTransparency = 1
+    var202.CanvasSize = UDim2.new(0, 0, 0, 2430)
+    Instance.new("UIListLayout", var202).Padding = UDim.new(0, 10)
+    local var214 = Instance.new("Frame", var202)
+    var214.Size = UDim2.new(1, -10, 0, 80)
+    var214.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var214)
+    local var222 = Instance.new("TextLabel", var214)
+    var222.Text = "13st Cripz SKY"
+    var222.Position = UDim2.new(0, 10, 0, 5)
+    var222.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var222.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var222.Font = Enum.Font.GothamBold
+    var222.TextScaled = true
+    var222.BackgroundTransparency = 1
+    local var232 = Instance.new("TextLabel", var214)
+    var232.Text = "Change the sky to 13st Cripz Logo"
+    var232.Position = UDim2.new(0, 10, 0.5, 0)
+    var232.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var232.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var232.Font = Enum.Font.Gotham
+    var232.TextScaled = true
+    var232.BackgroundTransparency = 1
+    local var242 = Instance.new("TextButton", var214)
+    var242.Text = "CLICK"
+    var242.Size = UDim2.new(0, 100, 0, 50)
+    var242.Position = UDim2.new(1, -110, 0.5, -25)
+    var242.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var242.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var242.Font = Enum.Font.GothamBold
+    var242.TextScaled = true
+    Instance.new("UICorner", var242)
+    var242.MouseButton1Click:Connect(function()
+        game:GetService("Lighting"):ClearAllChildren()
+        local var260 = Instance.new("Sky")
+        var260.SkyboxBk = "rbxassetid://71753429834837"
+        var260.SkyboxDn = "rbxassetid://71753429834837"
+        var260.SkyboxFt = "rbxassetid://71753429834837"
+        var260.SkyboxLf = "rbxassetid://71753429834837"
+        var260.SkyboxRt = "rbxassetid://71753429834837"
+        var260.SkyboxUp = "rbxassetid://71753429834837"
+        var260.Parent = game:GetService("Lighting")
+    end)
+    local var263 = Instance.new("Frame", var202)
+    var263.Size = UDim2.new(1, -10, 0, 80)
+    var263.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var263)
+    local var271 = Instance.new("TextLabel", var263)
+    var271.Text = "13st Cripz SPAM"
+    var271.Position = UDim2.new(0, 10, 0, 5)
+    var271.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var271.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var271.Font = Enum.Font.GothamBold
+    var271.TextScaled = true
+    var271.BackgroundTransparency = 1
+    local var281 = Instance.new("TextLabel", var263)
+    var281.Text = "Spam all decals with 13st Cripz Logo"
+    var281.Position = UDim2.new(0, 10, 0.5, 0)
+    var281.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var281.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var281.Font = Enum.Font.Gotham
+    var281.TextScaled = true
+    var281.BackgroundTransparency = 1
+    local var291 = Instance.new("TextButton", var263)
+    var291.Text = "CLICK"
+    var291.Size = UDim2.new(0, 100, 0, 50)
+    var291.Position = UDim2.new(1, -110, 0.5, -25)
+    var291.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var291.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var291.Font = Enum.Font.GothamBold
+    var291.TextScaled = true
+    Instance.new("UICorner", var291)
+    var291.MouseButton1Click:Connect(function()
+        for k307, val307 in ipairs(workspace:GetChildren()) do
+            val307:IsA("Decal")
+            val307:Destroy()
+        end
+        for k313, val313 in ipairs(workspace:GetChildren()) do
+            val313:IsA("BasePart")
+            for k318, val318 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var320 = Instance.new("Decal")
+            var320.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var320.Face = val318
+            var320.Parent = val313
+        end
+        end
+    end)
+    local var323 = Instance.new("Frame", var202)
+    var323.Size = UDim2.new(1, -10, 0, 80)
+    var323.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var323)
+    local var331 = Instance.new("TextLabel", var323)
+    var331.Text = "DELETE MAP"
+    var331.Position = UDim2.new(0, 10, 0, 5)
+    var331.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var331.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var331.Font = Enum.Font.GothamBold
+    var331.TextScaled = true
+    var331.BackgroundTransparency = 1
+    local var341 = Instance.new("TextLabel", var323)
+    var341.Text = "Delete Map"
+    var341.Position = UDim2.new(0, 10, 0.5, 0)
+    var341.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var341.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var341.Font = Enum.Font.Gotham
+    var341.TextScaled = true
+    var341.BackgroundTransparency = 1
+    local var351 = Instance.new("TextButton", var323)
+    var351.Text = "CLICK"
+    var351.Size = UDim2.new(0, 100, 0, 50)
+    var351.Position = UDim2.new(1, -110, 0.5, -25)
+    var351.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var351.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var351.Font = Enum.Font.GothamBold
+    var351.TextScaled = true
+    Instance.new("UICorner", var351)
+    var351.MouseButton1Click:Connect(function()
+        print("Deleting EVERYTHING in workspace...")
+        for k368, val368 in ipairs(workspace:GetChildren()) do
+            local _ = val368.Name
+            local _ = val368.Name
+            val368:Destroy()
+        end
+        print("All objects deleted (client-side only).")
+    end)
+    local var376 = Instance.new("Frame", var202)
+    var376.Size = UDim2.new(1, -10, 0, 80)
+    var376.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var376)
+    local var384 = Instance.new("TextLabel", var376)
+    var384.Text = "BOW"
+    var384.Position = UDim2.new(0, 10, 0, 5)
+    var384.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var384.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var384.Font = Enum.Font.GothamBold
+    var384.TextScaled = true
+    var384.BackgroundTransparency = 1
+    local var394 = Instance.new("TextLabel", var376)
+    var394.Text = "Show persistent full-screen image and looping sound for all players"
+    var394.Position = UDim2.new(0, 10, 0.5, 0)
+    var394.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var394.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var394.Font = Enum.Font.Gotham
+    var394.TextScaled = true
+    var394.BackgroundTransparency = 1
+    local var404 = Instance.new("TextButton", var376)
+    var404.Text = "CLICK"
+    var404.Size = UDim2.new(0, 100, 0, 50)
+    var404.Position = UDim2.new(1, -110, 0.5, -25)
+    var404.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var404.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var404.Font = Enum.Font.GothamBold
+    var404.TextScaled = true
+    Instance.new("UICorner", var404)
+    var404.MouseButton1Click:Connect(function()
+        for k421, val421 in pairs(game:GetService("Players"):GetPlayers()) do
+            val421:FindFirstChild("PlayerGui")
+            val421.PlayerGui:FindFirstChild("BOW_GUI"):Destroy()
+            local var430 = Instance.new("ScreenGui")
+            var430.Name = "BOW_GUI"
+            var430.ResetOnSpawn = false
+            var430.Parent = val421.PlayerGui
+            var430.IgnoreGuiInset = true
+            local var433 = Instance.new("ImageLabel")
+            var433.Size = UDim2.new(1, 0, 1, 0)
+            var433.Position = UDim2.new(0, 0, 0, 0)
+            var433.BackgroundTransparency = 1
+            var433.Image = "rbxassetid://71753429834837"
+            var433.ScaleType = Enum.ScaleType.Stretch
+            var433.Parent = var430
+        end
+        local var441 = Instance.new("Sound")
+        var441.SoundId = "rbxassetid://90905388192102"
+        var441.Volume = 10
+        var441.Looped = true
+        var441.Parent = workspace
+        var441:Play()
+    end)
+    local var446 = Instance.new("Frame", var202)
+    var446.Size = UDim2.new(1, -10, 0, 80)
+    var446.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var446)
+    local var454 = Instance.new("TextLabel", var446)
+    var454.Text = "KICK ALL"
+    var454.Position = UDim2.new(0, 10, 0, 5)
+    var454.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var454.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var454.Font = Enum.Font.GothamBold
+    var454.TextScaled = true
+    var454.BackgroundTransparency = 1
+    local var464 = Instance.new("TextLabel", var446)
+    var464.Text = "Kick all players with a custom message (except the clicker)"
+    var464.Position = UDim2.new(0, 10, 0.5, 0)
+    var464.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var464.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var464.Font = Enum.Font.Gotham
+    var464.TextScaled = true
+    var464.BackgroundTransparency = 1
+    local var474 = Instance.new("TextButton", var446)
+    var474.Text = "CLICK"
+    var474.Size = UDim2.new(0, 100, 0, 50)
+    var474.Position = UDim2.new(1, -110, 0.5, -25)
+    var474.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var474.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var474.Font = Enum.Font.GothamBold
+    var474.TextScaled = true
+    Instance.new("UICorner", var474)
+    var474.MouseButton1Click:Connect(function()
+        error("[string \"luau.load(...)\"]:1: attempt to index nil with 'WaitForChild'")
+    end)
+    local var491 = Instance.new("Frame", var202)
+    var491.Size = UDim2.new(1, -10, 0, 80)
+    var491.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var491)
+    local var499 = Instance.new("TextLabel", var491)
+    var499.Text = "WIPE ALL"
+    var499.Position = UDim2.new(0, 10, 0, 5)
+    var499.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var499.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var499.Font = Enum.Font.GothamBold
+    var499.TextScaled = true
+    var499.BackgroundTransparency = 1
+    local var509 = Instance.new("TextLabel", var491)
+    var509.Text = "Kill everyone and show wipe message with sound (does NOT delete map)"
+    var509.Position = UDim2.new(0, 10, 0.5, 0)
+    var509.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var509.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var509.Font = Enum.Font.Gotham
+    var509.TextScaled = true
+    var509.BackgroundTransparency = 1
+    local var519 = Instance.new("TextButton", var491)
+    var519.Text = "CLICK"
+    var519.Size = UDim2.new(0, 100, 0, 50)
+    var519.Position = UDim2.new(1, -110, 0.5, -25)
+    var519.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var519.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var519.Font = Enum.Font.GothamBold
+    var519.TextScaled = true
+    Instance.new("UICorner", var519)
+    var519.MouseButton1Click:Connect(function()
+        local var535 = Instance.new("Sound")
+        var535.SoundId = "rbxassetid://6910636107"
+        var535.Looped = false
+        var535.Volume = 1
+        var535.Parent = workspace
+        var535:Play()
+        for k539, val539 in pairs(Players1:GetPlayers()) do
+            val539:FindFirstChild("PlayerGui")
+            val539.PlayerGui:FindFirstChild("13stCripzWipeGui"):Destroy()
+            local var548 = Instance.new("ScreenGui")
+            var548.Name = "13stCripzWipeGui"
+            var548.ResetOnSpawn = false
+            var548.Parent = val539.PlayerGui
+            local var551 = Instance.new("TextLabel", var548)
+            var551.Size = UDim2.new(1, 0, 1, 0)
+            var551.Position = UDim2.new(0, 0, 0, 0)
+            var551.BackgroundTransparency = 1
+            var551.Text = "13st Cripz WIPED Y'ALL"
+            var551.TextColor3 = Color3.fromRGB(255, 0, 0)
+            var551.Font = Enum.Font.GothamBlack
+            var551.TextScaled = true
+            var551.TextStrokeTransparency = 0
+            var551.TextStrokeColor3 = Color3.new(0, 0, 0)
+            var551.TextTransparency = 0
+            local var563 = Instance.new("UIStroke", var551)
+            var563.Thickness = 6
+            var563.Color = Color3.fromRGB(0, 0, 0)
+            var563.Transparency = 0.6
+            task.delay(6, function()
+                local _ = var548.Parent
+                var548:Destroy()
+        end)
+        end
+        task.wait(0.25)
+        for k572, val572 in pairs(Players1:GetPlayers()) do
+            local _ = val572.Character
+            val572.Character:FindFirstChildOfClass("Humanoid").Health = 0
+        end
+        error("[string \"luau.load(...)\"]:1: attempt to call a nil value")
+    end)
+    local var579 = Instance.new("Frame", var202)
+    var579.Size = UDim2.new(1, -10, 0, 80)
+    var579.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var579)
+    local var587 = Instance.new("TextLabel", var579)
+    var587.Text = "EXPLODE ALL"
+    var587.Position = UDim2.new(0, 10, 0, 5)
+    var587.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var587.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var587.Font = Enum.Font.GothamBold
+    var587.TextScaled = true
+    var587.BackgroundTransparency = 1
+    local var597 = Instance.new("TextLabel", var579)
+    var597.Text = "Make everyone explode instantly"
+    var597.Position = UDim2.new(0, 10, 0.5, 0)
+    var597.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var597.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var597.Font = Enum.Font.Gotham
+    var597.TextScaled = true
+    var597.BackgroundTransparency = 1
+    local var607 = Instance.new("TextButton", var579)
+    var607.Text = "CLICK"
+    var607.Size = UDim2.new(0, 100, 0, 50)
+    var607.Position = UDim2.new(1, -110, 0.5, -25)
+    var607.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var607.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var607.Font = Enum.Font.GothamBold
+    var607.TextScaled = true
+    Instance.new("UICorner", var607)
+    var607.MouseButton1Click:Connect(function()
+        for k623, val623 in pairs(Players1:GetPlayers()) do
+            local _ = val623.Character
+            val623.Character:FindFirstChild("HumanoidRootPart")
+            local var629 = Instance.new("Explosion")
+            var629.Position = val623.Character.HumanoidRootPart.Position
+            var629.BlastRadius = 10
+            var629.BlastPressure = 500000
+            var629.Parent = workspace
+        end
+    end)
+    local var635 = Instance.new("Frame", var202)
+    var635.Size = UDim2.new(1, -10, 0, 80)
+    var635.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var635)
+    local var643 = Instance.new("TextLabel", var635)
+    var643.Text = "FLOOD MAP"
+    var643.Position = UDim2.new(0, 10, 0, 5)
+    var643.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var643.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var643.Font = Enum.Font.GothamBold
+    var643.TextScaled = true
+    var643.BackgroundTransparency = 1
+    local var653 = Instance.new("TextLabel", var635)
+    var653.Text = "Flood the map with terrain water and make everyone swim"
+    var653.Position = UDim2.new(0, 10, 0.5, 0)
+    var653.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var653.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var653.Font = Enum.Font.Gotham
+    var653.TextScaled = true
+    var653.BackgroundTransparency = 1
+    local var663 = Instance.new("TextButton", var635)
+    var663.Text = "CLICK"
+    var663.Size = UDim2.new(0, 100, 0, 50)
+    var663.Position = UDim2.new(1, -110, 0.5, -25)
+    var663.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var663.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var663.Font = Enum.Font.GothamBold
+    var663.TextScaled = true
+    Instance.new("UICorner", var663)
+    var663.MouseButton1Click:Connect(function()
+        workspace:FindFirstChildOfClass("Terrain")
+        for k681, val681 in pairs(Players1:GetPlayers()) do
+            local _ = val681.Character
+            val681.Character:FindFirstChild("Humanoid")
+            local var687 = val681.Character.Humanoid
+            var687.PlatformStand = false
+            var687:ChangeState(Enum.HumanoidStateType.Swimming)
+        end
+        error("[string \"luau.load(...)\"]:1: attempt to call a nil value")
+    end)
+    local var694 = Instance.new("Frame", var202)
+    var694.Size = UDim2.new(1, -10, 0, 80)
+    var694.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var694)
+    local var702 = Instance.new("TextLabel", var694)
+    var702.Text = "FREEZE ALL"
+    var702.Position = UDim2.new(0, 10, 0, 5)
+    var702.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var702.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var702.Font = Enum.Font.GothamBold
+    var702.TextScaled = true
+    var702.BackgroundTransparency = 1
+    local var712 = Instance.new("TextLabel", var694)
+    var712.Text = "Freeze all players in place"
+    var712.Position = UDim2.new(0, 10, 0.5, 0)
+    var712.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var712.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var712.Font = Enum.Font.Gotham
+    var712.TextScaled = true
+    var712.BackgroundTransparency = 1
+    local var722 = Instance.new("TextButton", var694)
+    var722.Text = "CLICK"
+    var722.Size = UDim2.new(0, 100, 0, 50)
+    var722.Position = UDim2.new(1, -110, 0.5, -25)
+    var722.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var722.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var722.Font = Enum.Font.GothamBold
+    var722.TextScaled = true
+    Instance.new("UICorner", var722)
+    var722.MouseButton1Click:Connect(function()
+        for k738, val738 in pairs(Players1:GetPlayers()) do
+            local _ = val738.Character
+            local var742 = val738.Character:FindFirstChildOfClass("Humanoid")
+            var742.WalkSpeed = 0
+            var742.JumpPower = 0
+            val738.Character:FindFirstChild("HumanoidRootPart").Anchored = true
+        end
+    end)
+    local var748 = Instance.new("Frame", var202)
+    var748.Size = UDim2.new(1, -10, 0, 80)
+    var748.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var748)
+    local var756 = Instance.new("TextLabel", var748)
+    var756.Text = "UNFREEZE ALL"
+    var756.Position = UDim2.new(0, 10, 0, 5)
+    var756.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var756.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var756.Font = Enum.Font.GothamBold
+    var756.TextScaled = true
+    var756.BackgroundTransparency = 1
+    local var766 = Instance.new("TextLabel", var748)
+    var766.Text = "Unfreeze all players so they can move again"
+    var766.Position = UDim2.new(0, 10, 0.5, 0)
+    var766.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var766.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var766.Font = Enum.Font.Gotham
+    var766.TextScaled = true
+    var766.BackgroundTransparency = 1
+    local var776 = Instance.new("TextButton", var748)
+    var776.Text = "CLICK"
+    var776.Size = UDim2.new(0, 100, 0, 50)
+    var776.Position = UDim2.new(1, -110, 0.5, -25)
+    var776.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var776.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var776.Font = Enum.Font.GothamBold
+    var776.TextScaled = true
+    Instance.new("UICorner", var776)
+    var776.MouseButton1Click:Connect(function()
+        for k792, val792 in pairs(Players1:GetPlayers()) do
+            local _ = val792.Character
+            local var796 = val792.Character:FindFirstChildOfClass("Humanoid")
+            var796.WalkSpeed = 16
+            var796.JumpPower = 50
+            val792.Character:FindFirstChild("HumanoidRootPart").Anchored = false
+        end
+    end)
+    local var802 = Instance.new("Frame", var202)
+    var802.Size = UDim2.new(1, -10, 0, 80)
+    var802.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var802)
+    local var810 = Instance.new("TextLabel", var802)
+    var810.Text = "STEAL ALL TOOLS"
+    var810.Position = UDim2.new(0, 10, 0, 5)
+    var810.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var810.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var810.Font = Enum.Font.GothamBold
+    var810.TextScaled = true
+    var810.BackgroundTransparency = 1
+    local var820 = Instance.new("TextLabel", var802)
+    var820.Text = "Get all tools from every player"
+    var820.Position = UDim2.new(0, 10, 0.5, 0)
+    var820.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var820.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var820.Font = Enum.Font.Gotham
+    var820.TextScaled = true
+    var820.BackgroundTransparency = 1
+    local var830 = Instance.new("TextButton", var802)
+    var830.Text = "CLICK"
+    var830.Size = UDim2.new(0, 100, 0, 50)
+    var830.Position = UDim2.new(1, -110, 0.5, -25)
+    var830.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var830.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var830.Font = Enum.Font.GothamBold
+    var830.TextScaled = true
+    Instance.new("UICorner", var830)
+        var830.MouseButton1Click:Connect(function()
+        for k846, val846 in pairs(Players1:GetPlayers()) do
+            local _ = val846.Backpack
+            for k850, val850 in pairs(val846.Backpack:GetChildren()) do
+            val850:IsA("Tool")
+        error("[string \"luau.load(...)\"]:1: attempt to index nil with 'Backpack'")
+    end)
+        local var855 = Instance.new("Frame", var202)
+        var855.Size = UDim2.new(1, -10, 0, 80)
+        var855.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+        Instance.new("UICorner", var855)
+        local var863 = Instance.new("TextLabel", var855)
+        var863.Text = "DISCO"
+        var863.Position = UDim2.new(0, 10, 0, 5)
+        var863.Size = UDim2.new(0.7, 0, 0.4, 0)
+        var863.TextColor3 = Color3.fromRGB(255, 255, 255)
+        var863.Font = Enum.Font.GothamBold
+        var863.TextScaled = true
+        var863.BackgroundTransparency = 1
+        local var873 = Instance.new("TextLabel", var855)
+        var873.Text = "Auto dance, play sound, make everything neon rainbow"
+        var873.Position = UDim2.new(0, 10, 0.5, 0)
+        var873.Size = UDim2.new(0.7, 0, 0.4, 0)
+        var873.TextColor3 = Color3.fromRGB(200, 200, 200)
+        var873.Font = Enum.Font.Gotham
+        var873.TextScaled = true
+        var873.BackgroundTransparency = 1
+        local var883 = Instance.new("TextButton", var855)
+        var883.Text = "CLICK"
+        var883.Size = UDim2.new(0, 100, 0, 50)
+        var883.Position = UDim2.new(1, -110, 0.5, -25)
+        var883.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+        var883.TextColor3 = Color3.fromRGB(255, 255, 255)
+        var883.Font = Enum.Font.GothamBold
+        var883.TextScaled = true
+        Instance.new("UICorner", var883)
+    var883.MouseButton1Click:Connect(function()
+            local var899 = Instance.new("Sound")
+            var899.SoundId = "rbxassetid://142376088"
+            var899.Looped = true
+            var899.Volume = 1
+            var899.Parent = workspace
+            var899:Play()
+            for k903, val903 in pairs(Players1:GetPlayers()) do
+            local _ = val903.Character
+            val903.Character:FindFirstChild("Humanoid")
+            Instance.new("Animation").AnimationId = "rbxassetid://507771019"
+            local var913 = val903.Character.Humanoid:LoadAnimation(Instance.new("Animation"))
+            var913.Priority = Enum.AnimationPriority.Action
+            var913:Play()
+        end
+        local _ = tick() + 15
+        for k921, val921 in pairs(workspace:GetDescendants()) do
+            val921:IsA("BasePart")
+            val921.Material = Enum.Material.Neon
+        end
+        error("[string \"luau.load(...)\"]:1: attempt to call a nil value")
+    end)
+    local var928 = Instance.new("Frame", var202)
+    var928.Size = UDim2.new(1, -10, 0, 80)
+    var928.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var928)
+    local var936 = Instance.new("TextLabel", var928)
+    var936.Text = "GLOBAL MESSAGE"
+    var936.Position = UDim2.new(0, 10, 0, 5)
+    var936.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var936.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var936.Font = Enum.Font.GothamBold
+    var936.TextScaled = true
+    var936.BackgroundTransparency = 1
+    local var946 = Instance.new("TextLabel", var928)
+    var946.Text = "Show global message to all players"
+    var946.Position = UDim2.new(0, 10, 0.5, 0)
+    var946.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var946.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var946.Font = Enum.Font.Gotham
+    var946.TextScaled = true
+    var946.BackgroundTransparency = 1
+    local var956 = Instance.new("TextButton", var928)
+    var956.Text = "CLICK"
+    var956.Size = UDim2.new(0, 100, 0, 50)
+    var956.Position = UDim2.new(1, -110, 0.5, -25)
+    var956.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var956.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var956.Font = Enum.Font.GothamBold
+    var956.TextScaled = true
+    Instance.new("UICorner", var956)
+    var956.MouseButton1Click:Connect(function()
+        for k972, val972 in pairs(Players1:GetPlayers()) do
+            val972:FindFirstChildOfClass("PlayerGui"):FindFirstChild("AdonisStyleMessage"):Destroy()
+            local var980 = Instance.new("ScreenGui")
+            var980.Name = "AdonisStyleMessage"
+            var980.ResetOnSpawn = false
+            var980.IgnoreGuiInset = true
+            var980.Parent = val972:FindFirstChildOfClass("PlayerGui")
+            local var982 = Instance.new("Frame")
+            var982.Size = UDim2.new(1, 0, 1, 0)
+            var982.BackgroundColor3 = Color3.new(0, 0, 0)
+            var982.BackgroundTransparency = 1
+            var982.Parent = var980
+            local var988 = Instance.new("TextLabel")
+            var988.AnchorPoint = Vector2.new(0.5, 0)
+            var988.Position = UDim2.new(0.5, 0, 0.15, 0)
+            var988.Size = UDim2.new(0.6, 0, 0.06, 0)
+            var988.BackgroundTransparency = 1
+            var988.Text = "GLOBAL MESSAGE"
+            var988.Font = Enum.Font.GothamBold
+            var988.TextScaled = true
+            var988.TextColor3 = Color3.fromRGB(255, 255, 255)
+            var988.TextStrokeTransparency = 0.3
+            var988.TextTransparency = 1
+            var988.Parent = var980
+            local var1000 = Instance.new("TextLabel")
+            var1000.AnchorPoint = Vector2.new(0.5, 0.5)
+            var1000.Position = UDim2.new(0.5, 0, 0.5, 0)
+            var1000.Size = UDim2.new(0.5, 0, 0.08, 0)
+            var1000.BackgroundTransparency = 1
+            var1000.Text = "13st Cripz WAS HERE!"
+            var1000.Font = Enum.Font.GothamBold
+            var1000.TextScaled = true
+            var1000.TextColor3 = Color3.fromRGB(255, 255, 255)
+            var1000.TextStrokeTransparency = 0.2
+            var1000.TextTransparency = 1
+            var1000.Parent = var980
+            local TweenService1011 = game:GetService("TweenService")
+            TweenService1011:Create(var982, TweenInfo.new(0.8), {
+            BackgroundTransparency = 0.5
+        }):Play()
+            TweenService1011:Create(var988, TweenInfo.new(0.8), {
+            TextTransparency = 0
+        }):Play()
+            TweenService1011:Create(var1000, TweenInfo.new(0.8), {
+            TextTransparency = 0
+        }):Play()
+            task.wait(3)
+            TweenService1011:Create(var982, TweenInfo.new(1), {
+            BackgroundTransparency = 1
+        }):Play()
+            TweenService1011:Create(var988, TweenInfo.new(1), {
+            TextTransparency = 1
+        }):Play()
+            local var1046 = TweenService1011:Create(var1000, TweenInfo.new(1), {
+            TextTransparency = 1
+        })
+            var1046:Play()
+            var1046.Completed:Connect(function()
+                var980:Destroy()
+        end)
+        end
+    end)
+    local var1056 = Instance.new("Frame", var202)
+    var1056.Size = UDim2.new(1, -10, 0, 80)
+    var1056.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var1056)
+    local var1064 = Instance.new("TextLabel", var1056)
+    var1064.Text = "BRING ALL"
+    var1064.Position = UDim2.new(0, 10, 0, 5)
+    var1064.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1064.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1064.Font = Enum.Font.GothamBold
+    var1064.TextScaled = true
+    var1064.BackgroundTransparency = 1
+    local var1074 = Instance.new("TextLabel", var1056)
+    var1074.Text = "Bring all players to your location"
+    var1074.Position = UDim2.new(0, 10, 0.5, 0)
+    var1074.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1074.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var1074.Font = Enum.Font.Gotham
+    var1074.TextScaled = true
+    var1074.BackgroundTransparency = 1
+    local var1084 = Instance.new("TextButton", var1056)
+    var1084.Text = "CLICK"
+    var1084.Size = UDim2.new(0, 100, 0, 50)
+    var1084.Position = UDim2.new(1, -110, 0.5, -25)
+    var1084.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var1084.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1084.Font = Enum.Font.GothamBold
+    var1084.TextScaled = true
+    Instance.new("UICorner", var1084)
+    var1084.MouseButton1Click:Connect(function()
+        error("[string \"luau.load(...)\"]:1: attempt to index nil with 'Character'")
+    end)
+    local var1101 = Instance.new("Frame", var202)
+    var1101.Size = UDim2.new(1, -10, 0, 80)
+    var1101.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var1101)
+    local var1109 = Instance.new("TextLabel", var1101)
+    var1109.Text = "CHAT ALL"
+    var1109.Position = UDim2.new(0, 10, 0, 5)
+    var1109.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1109.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1109.Font = Enum.Font.GothamBold
+    var1109.TextScaled = true
+    var1109.BackgroundTransparency = 1
+    local var1119 = Instance.new("TextLabel", var1101)
+    var1119.Text = "Make everyone chat 13st Cripz ON TOP"
+    var1119.Position = UDim2.new(0, 10, 0.5, 0)
+    var1119.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1119.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var1119.Font = Enum.Font.Gotham
+    var1119.TextScaled = true
+    var1119.BackgroundTransparency = 1
+    local var1129 = Instance.new("TextButton", var1101)
+    var1129.Text = "CLICK"
+    var1129.Size = UDim2.new(0, 100, 0, 50)
+    var1129.Position = UDim2.new(1, -110, 0.5, -25)
+    var1129.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var1129.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1129.Font = Enum.Font.GothamBold
+    var1129.TextScaled = true
+    Instance.new("UICorner", var1129)
+    var1129.MouseButton1Click:Connect(function()
+        for k1145, val1145 in pairs(Players1:GetPlayers()) do
+            local _ = val1145.Character
+            val1145.Character:FindFirstChild("Humanoid")
+            game:GetService("Chat"):Chat(val1145.Character.Head, "13st Cripz ON TOP", Enum.ChatColor.Red)
+        end
+    end)
+    local var1159 = Instance.new("Frame", var202)
+    var1159.Size = UDim2.new(1, -10, 0, 80)
+    var1159.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var1159)
+    local var1167 = Instance.new("TextLabel", var1159)
+    var1167.Text = "13st Cripz JUMP"
+    var1167.Position = UDim2.new(0, 10, 0, 5)
+    var1167.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1167.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1167.Font = Enum.Font.GothamBold
+    var1167.TextScaled = true
+    var1167.BackgroundTransparency = 1
+    local var1177 = Instance.new("TextLabel", var1159)
+    var1177.Text = "Make everyone jump"
+    var1177.Position = UDim2.new(0, 10, 0.5, 0)
+    var1177.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1177.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var1177.Font = Enum.Font.Gotham
+    var1177.TextScaled = true
+    var1177.BackgroundTransparency = 1
+    local var1187 = Instance.new("TextButton", var1159)
+    var1187.Text = "CLICK"
+    var1187.Size = UDim2.new(0, 100, 0, 50)
+    var1187.Position = UDim2.new(1, -110, 0.5, -25)
+    var1187.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var1187.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1187.Font = Enum.Font.GothamBold
+    var1187.TextScaled = true
+    Instance.new("UICorner", var1187)
+    var1187.MouseButton1Click:Connect(function()
+        for k1203, val1203 in pairs(Players1:GetPlayers()) do
+            local _ = val1203.Character
+            val1203.Character:FindFirstChild("HumanoidRootPart")
+            local var1209 = Instance.new("BodyVelocity")
+            var1209.Velocity = Vector3.new(0, 200, 0)
+            var1209.MaxForce = Vector3.new(100000, 100000, 100000)
+            var1209.Parent = val1203.Character.HumanoidRootPart
+            game.Debris:AddItem(var1209, 0.3)
+        end
+    end)
+    local var1221 = Instance.new("Frame", var202)
+    var1221.Size = UDim2.new(1, -10, 0, 80)
+    var1221.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var1221)
+    local var1229 = Instance.new("TextLabel", var1221)
+    var1229.Text = "SPEED ALL"
+    var1229.Position = UDim2.new(0, 10, 0, 5)
+    var1229.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1229.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1229.Font = Enum.Font.GothamBold
+    var1229.TextScaled = true
+    var1229.BackgroundTransparency = 1
+    local var1239 = Instance.new("TextLabel", var1221)
+    var1239.Text = "Toggle speed boost for everyone"
+    var1239.Position = UDim2.new(0, 10, 0.5, 0)
+    var1239.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1239.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var1239.Font = Enum.Font.Gotham
+    var1239.TextScaled = true
+    var1239.BackgroundTransparency = 1
+    local var1249 = Instance.new("TextButton", var1221)
+    var1249.Text = "CLICK"
+    var1249.Size = UDim2.new(0, 100, 0, 50)
+    var1249.Position = UDim2.new(1, -110, 0.5, -25)
+    var1249.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var1249.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1249.Font = Enum.Font.GothamBold
+    var1249.TextScaled = true
+    Instance.new("UICorner", var1249)
+    var1249.MouseButton1Click:Connect(function()
+        for k1265, val1265 in pairs(Players1:GetPlayers()) do
+            local _ = val1265.Character
+            val1265.Character:FindFirstChild("Humanoid")
+            local var1271 = val1265.Character.Humanoid
+            local _ = var1271.WalkSpeed
+            var1271.WalkSpeed = 16
+        end
+    end)
+    local var1275 = Instance.new("Frame", var202)
+    var1275.Size = UDim2.new(1, -10, 0, 80)
+    var1275.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var1275)
+    local var1283 = Instance.new("TextLabel", var1275)
+    var1283.Text = "OVERHEAD ALL"
+    var1283.Position = UDim2.new(0, 10, 0, 5)
+    var1283.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1283.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1283.Font = Enum.Font.GothamBold
+    var1283.TextScaled = true
+    var1283.BackgroundTransparency = 1
+    local var1293 = Instance.new("TextLabel", var1275)
+    var1293.Text = "Show overhead text on all players"
+    var1293.Position = UDim2.new(0, 10, 0.5, 0)
+    var1293.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1293.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var1293.Font = Enum.Font.Gotham
+    var1293.TextScaled = true
+    var1293.BackgroundTransparency = 1
+    local var1303 = Instance.new("TextButton", var1275)
+    var1303.Text = "CLICK"
+    var1303.Size = UDim2.new(0, 100, 0, 50)
+    var1303.Position = UDim2.new(1, -110, 0.5, -25)
+    var1303.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var1303.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1303.Font = Enum.Font.GothamBold
+    var1303.TextScaled = true
+    Instance.new("UICorner", var1303)
+    var1303.MouseButton1Click:Connect(function()
+        for k1319, val1319 in pairs(Players1:GetPlayers()) do
+            local _ = val1319.Character
+            val1319.Character:FindFirstChild("Head")
+            val1319.Character.Head:FindFirstChild("13stCripzOverhead"):Destroy()
+            local var1331 = Instance.new("BillboardGui")
+            var1331.Name = "13stCripzOverhead"
+            var1331.Size = UDim2.new(0, 200, 0, 50)
+            var1331.StudsOffset = Vector3.new(0, 3, 0)
+            var1331.AlwaysOnTop = true
+            var1331.Parent = val1319.Character.Head
+            local var1339 = Instance.new("TextLabel")
+            var1339.Size = UDim2.new(1, 0, 1, 0)
+            var1339.BackgroundTransparency = 1
+            var1339.TextColor3 = Color3.fromRGB(255, 0, 0)
+            var1339.Font = Enum.Font.Bangers
+            var1339.TextScaled = true
+            var1339.Text = "13st Cripz WAS HERE NIGGA!"
+            var1339.Parent = var1331
+        end
+    end)
+    local var1348 = Instance.new("Frame", var202)
+    var1348.Size = UDim2.new(1, -10, 0, 80)
+    var1348.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var1348)
+    local var1356 = Instance.new("TextLabel", var1348)
+    var1356.Text = "FALLING LIGHT"
+    var1356.Position = UDim2.new(0, 10, 0, 5)
+    var1356.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1356.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1356.Font = Enum.Font.GothamBold
+    var1356.TextScaled = true
+    var1356.BackgroundTransparency = 1
+    local var1366 = Instance.new("TextLabel", var1348)
+    var1366.Text = "Spawn 50-100 glowing collidable lights above everyone like rain"
+    var1366.Position = UDim2.new(0, 10, 0.5, 0)
+    var1366.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var1366.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var1366.Font = Enum.Font.Gotham
+    var1366.TextScaled = true
+    var1366.BackgroundTransparency = 1
+    local var1376 = Instance.new("TextButton", var1348)
+    var1376.Text = "CLICK"
+    var1376.Size = UDim2.new(0, 100, 0, 50)
+    var1376.Position = UDim2.new(1, -110, 0.5, -25)
+    var1376.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var1376.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var1376.Font = Enum.Font.GothamBold
+    var1376.TextScaled = true
+    Instance.new("UICorner", var1376)
+    var1376.MouseButton1Click:Connect(function()
+        for k1392, val1392 in pairs(Players1:GetPlayers()) do
+            local _ = val1392.Character
+            val1392.Character:FindFirstChild("HumanoidRootPart")
+            local var1398 = Instance.new("Part")
+            var1398.Size = Vector3.new(1, 1, 1)
+            var1398.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-2, 60, 3)
+            var1398.Anchored = false
+            var1398.CanCollide = true
+            var1398.Material = Enum.Material.Neon
+            var1398.Color = Color3.fromHSV(1, 1, 1)
+            var1398.Parent = workspace
+            local var1412 = Instance.new("PointLight", var1398)
+            var1412.Range = 15
+            var1412.Brightness = 5
+            var1412.Color = var1398.Color
+            game.Debris:AddItem(var1398, 8)
+            local var1418 = Instance.new("Part")
+            var1418.Size = Vector3.new(1, 1, 1)
+            var1418.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-7, 55, 1)
+            var1418.Anchored = false
+            var1418.CanCollide = true
+            var1418.Material = Enum.Material.Neon
+            var1418.Color = Color3.fromHSV(1, 1, 1)
+            var1418.Parent = workspace
+            local var1432 = Instance.new("PointLight", var1418)
+            var1432.Range = 15
+            var1432.Brightness = 5
+            var1432.Color = var1418.Color
+            game.Debris:AddItem(var1418, 8)
+            local var1438 = Instance.new("Part")
+            var1438.Size = Vector3.new(1, 1, 1)
+            var1438.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-2, 63, 9)
+            var1438.Anchored = false
+            var1438.CanCollide = true
+            var1438.Material = Enum.Material.Neon
+            var1438.Color = Color3.fromHSV(1, 1, 1)
+            var1438.Parent = workspace
+            local var1452 = Instance.new("PointLight", var1438)
+            var1452.Range = 15
+            var1452.Brightness = 5
+            var1452.Color = var1438.Color
+            game.Debris:AddItem(var1438, 8)
+            local var1458 = Instance.new("Part")
+            var1458.Size = Vector3.new(1, 1, 1)
+            var1458.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(8, 60, -4)
+            var1458.Anchored = false
+            var1458.CanCollide = true
+            var1458.Material = Enum.Material.Neon
+            var1458.Color = Color3.fromHSV(1, 1, 1)
+            var1458.Parent = workspace
+            local var1472 = Instance.new("PointLight", var1458)
+            var1472.Range = 15
+            var1472.Brightness = 5
+            var1472.Color = var1458.Color
+            game.Debris:AddItem(var1458, 8)
+            local var1478 = Instance.new("Part")
+            var1478.Size = Vector3.new(1, 1, 1)
+            var1478.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(2, 60, 6)
+            var1478.Anchored = false
+            var1478.CanCollide = true
+            var1478.Material = Enum.Material.Neon
+            var1478.Color = Color3.fromHSV(1, 1, 1)
+            var1478.Parent = workspace
+            local var1492 = Instance.new("PointLight", var1478)
+            var1492.Range = 15
+            var1492.Brightness = 5
+            var1492.Color = var1478.Color
+            game.Debris:AddItem(var1478, 8)
+            local var1498 = Instance.new("Part")
+            var1498.Size = Vector3.new(1, 1, 1)
+            var1498.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-6, 59, -5)
+            var1498.Anchored = false
+            var1498.CanCollide = true
+            var1498.Material = Enum.Material.Neon
+            var1498.Color = Color3.fromHSV(1, 1, 1)
+            var1498.Parent = workspace
+            local var1512 = Instance.new("PointLight", var1498)
+            var1512.Range = 15
+            var1512.Brightness = 5
+            var1512.Color = var1498.Color
+            game.Debris:AddItem(var1498, 8)
+            local var1518 = Instance.new("Part")
+            var1518.Size = Vector3.new(1, 1, 1)
+            var1518.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(1, 54, -2)
+            var1518.Anchored = false
+            var1518.CanCollide = true
+            var1518.Material = Enum.Material.Neon
+            var1518.Color = Color3.fromHSV(1, 1, 1)
+            var1518.Parent = workspace
+            local var1532 = Instance.new("PointLight", var1518)
+            var1532.Range = 15
+            var1532.Brightness = 5
+            var1532.Color = var1518.Color
+            game.Debris:AddItem(var1518, 8)
+            local var1538 = Instance.new("Part")
+            var1538.Size = Vector3.new(1, 1, 1)
+            var1538.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(0, 62, 6)
+            var1538.Anchored = false
+            var1538.CanCollide = true
+            var1538.Material = Enum.Material.Neon
+            var1538.Color = Color3.fromHSV(1, 1, 1)
+            var1538.Parent = workspace
+            local var1552 = Instance.new("PointLight", var1538)
+            var1552.Range = 15
+            var1552.Brightness = 5
+            var1552.Color = var1538.Color
+            game.Debris:AddItem(var1538, 8)
+            local var1558 = Instance.new("Part")
+            var1558.Size = Vector3.new(1, 1, 1)
+            var1558.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(8, 62, 3)
+            var1558.Anchored = false
+            var1558.CanCollide = true
+            var1558.Material = Enum.Material.Neon
+            var1558.Color = Color3.fromHSV(1, 1, 1)
+            var1558.Parent = workspace
+            local var1572 = Instance.new("PointLight", var1558)
+            var1572.Range = 15
+            var1572.Brightness = 5
+            var1572.Color = var1558.Color
+            game.Debris:AddItem(var1558, 8)
+            local var1578 = Instance.new("Part")
+            var1578.Size = Vector3.new(1, 1, 1)
+            var1578.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(2, 65, 3)
+            var1578.Anchored = false
+            var1578.CanCollide = true
+            var1578.Material = Enum.Material.Neon
+            var1578.Color = Color3.fromHSV(1, 1, 1)
+            var1578.Parent = workspace
+            local var1592 = Instance.new("PointLight", var1578)
+            var1592.Range = 15
+            var1592.Brightness = 5
+            var1592.Color = var1578.Color
+            game.Debris:AddItem(var1578, 8)
+            local var1598 = Instance.new("Part")
+            var1598.Size = Vector3.new(1, 1, 1)
+            var1598.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(4, 62, 4)
+            var1598.Anchored = false
+            var1598.CanCollide = true
+            var1598.Material = Enum.Material.Neon
+            var1598.Color = Color3.fromHSV(1, 1, 1)
+            var1598.Parent = workspace
+            local var1612 = Instance.new("PointLight", var1598)
+            var1612.Range = 15
+            var1612.Brightness = 5
+            var1612.Color = var1598.Color
+            game.Debris:AddItem(var1598, 8)
+            local var1618 = Instance.new("Part")
+            var1618.Size = Vector3.new(1, 1, 1)
+            var1618.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-9, 50, -3)
+            var1618.Anchored = false
+            var1618.CanCollide = true
+            var1618.Material = Enum.Material.Neon
+            var1618.Color = Color3.fromHSV(1, 1, 1)
+            var1618.Parent = workspace
+            local var1632 = Instance.new("PointLight", var1618)
+            var1632.Range = 15
+            var1632.Brightness = 5
+            var1632.Color = var1618.Color
+            game.Debris:AddItem(var1618, 8)
+            local var1638 = Instance.new("Part")
+            var1638.Size = Vector3.new(1, 1, 1)
+            var1638.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(6, 69, -4)
+            var1638.Anchored = false
+            var1638.CanCollide = true
+            var1638.Material = Enum.Material.Neon
+            var1638.Color = Color3.fromHSV(1, 1, 1)
+            var1638.Parent = workspace
+            local var1652 = Instance.new("PointLight", var1638)
+            var1652.Range = 15
+            var1652.Brightness = 5
+            var1652.Color = var1638.Color
+            game.Debris:AddItem(var1638, 8)
+            local var1658 = Instance.new("Part")
+            var1658.Size = Vector3.new(1, 1, 1)
+            var1658.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(5, 67, 4)
+            var1658.Anchored = false
+            var1658.CanCollide = true
+            var1658.Material = Enum.Material.Neon
+            var1658.Color = Color3.fromHSV(1, 1, 1)
+            var1658.Parent = workspace
+            local var1672 = Instance.new("PointLight", var1658)
+            var1672.Range = 15
+            var1672.Brightness = 5
+            var1672.Color = var1658.Color
+            game.Debris:AddItem(var1658, 8)
+            local var1678 = Instance.new("Part")
+            var1678.Size = Vector3.new(1, 1, 1)
+            var1678.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(7, 56, 9)
+            var1678.Anchored = false
+            var1678.CanCollide = true
+            var1678.Material = Enum.Material.Neon
+            var1678.Color = Color3.fromHSV(1, 1, 1)
+            var1678.Parent = workspace
+            local var1692 = Instance.new("PointLight", var1678)
+            var1692.Range = 15
+            var1692.Brightness = 5
+            var1692.Color = var1678.Color
+            game.Debris:AddItem(var1678, 8)
+            local var1698 = Instance.new("Part")
+            var1698.Size = Vector3.new(1, 1, 1)
+            var1698.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(9, 52, -9)
+            var1698.Anchored = false
+            var1698.CanCollide = true
+            var1698.Material = Enum.Material.Neon
+            var1698.Color = Color3.fromHSV(1, 1, 1)
+            var1698.Parent = workspace
+            local var1712 = Instance.new("PointLight", var1698)
+            var1712.Range = 15
+            var1712.Brightness = 5
+            var1712.Color = var1698.Color
+            game.Debris:AddItem(var1698, 8)
+            local var1718 = Instance.new("Part")
+            var1718.Size = Vector3.new(1, 1, 1)
+            var1718.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-3, 55, -10)
+            var1718.Anchored = false
+            var1718.CanCollide = true
+            var1718.Material = Enum.Material.Neon
+            var1718.Color = Color3.fromHSV(1, 1, 1)
+            var1718.Parent = workspace
+            local var1732 = Instance.new("PointLight", var1718)
+            var1732.Range = 15
+            var1732.Brightness = 5
+            var1732.Color = var1718.Color
+            game.Debris:AddItem(var1718, 8)
+            local var1738 = Instance.new("Part")
+            var1738.Size = Vector3.new(1, 1, 1)
+            var1738.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-8, 70, -2)
+            var1738.Anchored = false
+            var1738.CanCollide = true
+            var1738.Material = Enum.Material.Neon
+            var1738.Color = Color3.fromHSV(1, 1, 1)
+            var1738.Parent = workspace
+            local var1752 = Instance.new("PointLight", var1738)
+            var1752.Range = 15
+            var1752.Brightness = 5
+            var1752.Color = var1738.Color
+            game.Debris:AddItem(var1738, 8)
+            local var1758 = Instance.new("Part")
+            var1758.Size = Vector3.new(1, 1, 1)
+            var1758.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-5, 59, 5)
+            var1758.Anchored = false
+            var1758.CanCollide = true
+            var1758.Material = Enum.Material.Neon
+            var1758.Color = Color3.fromHSV(1, 1, 1)
+            var1758.Parent = workspace
+            local var1772 = Instance.new("PointLight", var1758)
+            var1772.Range = 15
+            var1772.Brightness = 5
+            var1772.Color = var1758.Color
+            game.Debris:AddItem(var1758, 8)
+            local var1778 = Instance.new("Part")
+            var1778.Size = Vector3.new(1, 1, 1)
+            var1778.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 64, 3)
+            var1778.Anchored = false
+            var1778.CanCollide = true
+            var1778.Material = Enum.Material.Neon
+            var1778.Color = Color3.fromHSV(1, 1, 1)
+            var1778.Parent = workspace
+            local var1792 = Instance.new("PointLight", var1778)
+            var1792.Range = 15
+            var1792.Brightness = 5
+            var1792.Color = var1778.Color
+            game.Debris:AddItem(var1778, 8)
+            local var1798 = Instance.new("Part")
+            var1798.Size = Vector3.new(1, 1, 1)
+            var1798.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-1, 62, 5)
+            var1798.Anchored = false
+            var1798.CanCollide = true
+            var1798.Material = Enum.Material.Neon
+            var1798.Color = Color3.fromHSV(1, 1, 1)
+            var1798.Parent = workspace
+            local var1812 = Instance.new("PointLight", var1798)
+            var1812.Range = 15
+            var1812.Brightness = 5
+            var1812.Color = var1798.Color
+            game.Debris:AddItem(var1798, 8)
+            local var1818 = Instance.new("Part")
+            var1818.Size = Vector3.new(1, 1, 1)
+            var1818.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-5, 57, 5)
+            var1818.Anchored = false
+            var1818.CanCollide = true
+            var1818.Material = Enum.Material.Neon
+            var1818.Color = Color3.fromHSV(1, 1, 1)
+            var1818.Parent = workspace
+            local var1832 = Instance.new("PointLight", var1818)
+            var1832.Range = 15
+            var1832.Brightness = 5
+            var1832.Color = var1818.Color
+            game.Debris:AddItem(var1818, 8)
+            local var1838 = Instance.new("Part")
+            var1838.Size = Vector3.new(1, 1, 1)
+            var1838.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-9, 61, 1)
+            var1838.Anchored = false
+            var1838.CanCollide = true
+            var1838.Material = Enum.Material.Neon
+            var1838.Color = Color3.fromHSV(1, 1, 1)
+            var1838.Parent = workspace
+            local var1852 = Instance.new("PointLight", var1838)
+            var1852.Range = 15
+            var1852.Brightness = 5
+            var1852.Color = var1838.Color
+            game.Debris:AddItem(var1838, 8)
+            local var1858 = Instance.new("Part")
+            var1858.Size = Vector3.new(1, 1, 1)
+            var1858.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-3, 58, -6)
+            var1858.Anchored = false
+            var1858.CanCollide = true
+            var1858.Material = Enum.Material.Neon
+            var1858.Color = Color3.fromHSV(1, 1, 1)
+            var1858.Parent = workspace
+            local var1872 = Instance.new("PointLight", var1858)
+            var1872.Range = 15
+            var1872.Brightness = 5
+            var1872.Color = var1858.Color
+            game.Debris:AddItem(var1858, 8)
+            local var1878 = Instance.new("Part")
+            var1878.Size = Vector3.new(1, 1, 1)
+            var1878.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(2, 56, 9)
+            var1878.Anchored = false
+            var1878.CanCollide = true
+            var1878.Material = Enum.Material.Neon
+            var1878.Color = Color3.fromHSV(1, 1, 1)
+            var1878.Parent = workspace
+            local var1892 = Instance.new("PointLight", var1878)
+            var1892.Range = 15
+            var1892.Brightness = 5
+            var1892.Color = var1878.Color
+            game.Debris:AddItem(var1878, 8)
+            local var1898 = Instance.new("Part")
+            var1898.Size = Vector3.new(1, 1, 1)
+            var1898.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(1, 51, -3)
+            var1898.Anchored = false
+            var1898.CanCollide = true
+            var1898.Material = Enum.Material.Neon
+            var1898.Color = Color3.fromHSV(1, 1, 1)
+            var1898.Parent = workspace
+            local var1912 = Instance.new("PointLight", var1898)
+            var1912.Range = 15
+            var1912.Brightness = 5
+            var1912.Color = var1898.Color
+            game.Debris:AddItem(var1898, 8)
+            local var1918 = Instance.new("Part")
+            var1918.Size = Vector3.new(1, 1, 1)
+            var1918.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(5, 68, 5)
+            var1918.Anchored = false
+            var1918.CanCollide = true
+            var1918.Material = Enum.Material.Neon
+            var1918.Color = Color3.fromHSV(1, 1, 1)
+            var1918.Parent = workspace
+            local var1932 = Instance.new("PointLight", var1918)
+            var1932.Range = 15
+            var1932.Brightness = 5
+            var1932.Color = var1918.Color
+            game.Debris:AddItem(var1918, 8)
+            local var1938 = Instance.new("Part")
+            var1938.Size = Vector3.new(1, 1, 1)
+            var1938.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-8, 65, 4)
+            var1938.Anchored = false
+            var1938.CanCollide = true
+            var1938.Material = Enum.Material.Neon
+            var1938.Color = Color3.fromHSV(1, 1, 1)
+            var1938.Parent = workspace
+            local var1952 = Instance.new("PointLight", var1938)
+            var1952.Range = 15
+            var1952.Brightness = 5
+            var1952.Color = var1938.Color
+            game.Debris:AddItem(var1938, 8)
+            local var1958 = Instance.new("Part")
+            var1958.Size = Vector3.new(1, 1, 1)
+            var1958.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-9, 50, 5)
+            var1958.Anchored = false
+            var1958.CanCollide = true
+            var1958.Material = Enum.Material.Neon
+            var1958.Color = Color3.fromHSV(1, 1, 1)
+            var1958.Parent = workspace
+            local var1972 = Instance.new("PointLight", var1958)
+            var1972.Range = 15
+            var1972.Brightness = 5
+            var1972.Color = var1958.Color
+            game.Debris:AddItem(var1958, 8)
+            local var1978 = Instance.new("Part")
+            var1978.Size = Vector3.new(1, 1, 1)
+            var1978.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(8, 63, -3)
+            var1978.Anchored = false
+            var1978.CanCollide = true
+            var1978.Material = Enum.Material.Neon
+            var1978.Color = Color3.fromHSV(1, 1, 1)
+            var1978.Parent = workspace
+            local var1992 = Instance.new("PointLight", var1978)
+            var1992.Range = 15
+            var1992.Brightness = 5
+            var1992.Color = var1978.Color
+            game.Debris:AddItem(var1978, 8)
+            local var1998 = Instance.new("Part")
+            var1998.Size = Vector3.new(1, 1, 1)
+            var1998.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-4, 67, -8)
+            var1998.Anchored = false
+            var1998.CanCollide = true
+            var1998.Material = Enum.Material.Neon
+            var1998.Color = Color3.fromHSV(1, 1, 1)
+            var1998.Parent = workspace
+            local var2012 = Instance.new("PointLight", var1998)
+            var2012.Range = 15
+            var2012.Brightness = 5
+            var2012.Color = var1998.Color
+            game.Debris:AddItem(var1998, 8)
+            local var2018 = Instance.new("Part")
+            var2018.Size = Vector3.new(1, 1, 1)
+            var2018.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-4, 51, 7)
+            var2018.Anchored = false
+            var2018.CanCollide = true
+            var2018.Material = Enum.Material.Neon
+            var2018.Color = Color3.fromHSV(1, 1, 1)
+            var2018.Parent = workspace
+            local var2032 = Instance.new("PointLight", var2018)
+            var2032.Range = 15
+            var2032.Brightness = 5
+            var2032.Color = var2018.Color
+            game.Debris:AddItem(var2018, 8)
+            local var2038 = Instance.new("Part")
+            var2038.Size = Vector3.new(1, 1, 1)
+            var2038.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 52, -8)
+            var2038.Anchored = false
+            var2038.CanCollide = true
+            var2038.Material = Enum.Material.Neon
+            var2038.Color = Color3.fromHSV(1, 1, 1)
+            var2038.Parent = workspace
+            local var2052 = Instance.new("PointLight", var2038)
+            var2052.Range = 15
+            var2052.Brightness = 5
+            var2052.Color = var2038.Color
+            game.Debris:AddItem(var2038, 8)
+            local var2058 = Instance.new("Part")
+            var2058.Size = Vector3.new(1, 1, 1)
+            var2058.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(5, 50, -9)
+            var2058.Anchored = false
+            var2058.CanCollide = true
+            var2058.Material = Enum.Material.Neon
+            var2058.Color = Color3.fromHSV(1, 1, 1)
+            var2058.Parent = workspace
+            local var2072 = Instance.new("PointLight", var2058)
+            var2072.Range = 15
+            var2072.Brightness = 5
+            var2072.Color = var2058.Color
+            game.Debris:AddItem(var2058, 8)
+            local var2078 = Instance.new("Part")
+            var2078.Size = Vector3.new(1, 1, 1)
+            var2078.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 61, -4)
+            var2078.Anchored = false
+            var2078.CanCollide = true
+            var2078.Material = Enum.Material.Neon
+            var2078.Color = Color3.fromHSV(1, 1, 1)
+            var2078.Parent = workspace
+            local var2092 = Instance.new("PointLight", var2078)
+            var2092.Range = 15
+            var2092.Brightness = 5
+            var2092.Color = var2078.Color
+            game.Debris:AddItem(var2078, 8)
+            local var2098 = Instance.new("Part")
+            var2098.Size = Vector3.new(1, 1, 1)
+            var2098.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-5, 58, 2)
+            var2098.Anchored = false
+            var2098.CanCollide = true
+            var2098.Material = Enum.Material.Neon
+            var2098.Color = Color3.fromHSV(1, 1, 1)
+            var2098.Parent = workspace
+            local var2112 = Instance.new("PointLight", var2098)
+            var2112.Range = 15
+            var2112.Brightness = 5
+            var2112.Color = var2098.Color
+            game.Debris:AddItem(var2098, 8)
+            local var2118 = Instance.new("Part")
+            var2118.Size = Vector3.new(1, 1, 1)
+            var2118.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-3, 53, 7)
+            var2118.Anchored = false
+            var2118.CanCollide = true
+            var2118.Material = Enum.Material.Neon
+            var2118.Color = Color3.fromHSV(1, 1, 1)
+            var2118.Parent = workspace
+            local var2132 = Instance.new("PointLight", var2118)
+            var2132.Range = 15
+            var2132.Brightness = 5
+            var2132.Color = var2118.Color
+            game.Debris:AddItem(var2118, 8)
+            local var2138 = Instance.new("Part")
+            var2138.Size = Vector3.new(1, 1, 1)
+            var2138.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(0, 64, -2)
+            var2138.Anchored = false
+            var2138.CanCollide = true
+            var2138.Material = Enum.Material.Neon
+            var2138.Color = Color3.fromHSV(1, 1, 1)
+            var2138.Parent = workspace
+            local var2152 = Instance.new("PointLight", var2138)
+            var2152.Range = 15
+            var2152.Brightness = 5
+            var2152.Color = var2138.Color
+            game.Debris:AddItem(var2138, 8)
+            local var2158 = Instance.new("Part")
+            var2158.Size = Vector3.new(1, 1, 1)
+            var2158.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(0, 54, 4)
+            var2158.Anchored = false
+            var2158.CanCollide = true
+            var2158.Material = Enum.Material.Neon
+            var2158.Color = Color3.fromHSV(1, 1, 1)
+            var2158.Parent = workspace
+            local var2172 = Instance.new("PointLight", var2158)
+            var2172.Range = 15
+            var2172.Brightness = 5
+            var2172.Color = var2158.Color
+            game.Debris:AddItem(var2158, 8)
+            local var2178 = Instance.new("Part")
+            var2178.Size = Vector3.new(1, 1, 1)
+            var2178.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(5, 65, 0)
+            var2178.Anchored = false
+            var2178.CanCollide = true
+            var2178.Material = Enum.Material.Neon
+            var2178.Color = Color3.fromHSV(1, 1, 1)
+            var2178.Parent = workspace
+            local var2192 = Instance.new("PointLight", var2178)
+            var2192.Range = 15
+            var2192.Brightness = 5
+            var2192.Color = var2178.Color
+            game.Debris:AddItem(var2178, 8)
+            local var2198 = Instance.new("Part")
+            var2198.Size = Vector3.new(1, 1, 1)
+            var2198.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(1, 70, -5)
+            var2198.Anchored = false
+            var2198.CanCollide = true
+            var2198.Material = Enum.Material.Neon
+            var2198.Color = Color3.fromHSV(1, 1, 1)
+            var2198.Parent = workspace
+            local var2212 = Instance.new("PointLight", var2198)
+            var2212.Range = 15
+            var2212.Brightness = 5
+            var2212.Color = var2198.Color
+            game.Debris:AddItem(var2198, 8)
+            local var2218 = Instance.new("Part")
+            var2218.Size = Vector3.new(1, 1, 1)
+            var2218.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(10, 54, -7)
+            var2218.Anchored = false
+            var2218.CanCollide = true
+            var2218.Material = Enum.Material.Neon
+            var2218.Color = Color3.fromHSV(1, 1, 1)
+            var2218.Parent = workspace
+            local var2232 = Instance.new("PointLight", var2218)
+            var2232.Range = 15
+            var2232.Brightness = 5
+            var2232.Color = var2218.Color
+            game.Debris:AddItem(var2218, 8)
+            local var2238 = Instance.new("Part")
+            var2238.Size = Vector3.new(1, 1, 1)
+            var2238.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-8, 70, -8)
+            var2238.Anchored = false
+            var2238.CanCollide = true
+            var2238.Material = Enum.Material.Neon
+            var2238.Color = Color3.fromHSV(1, 1, 1)
+            var2238.Parent = workspace
+            local var2252 = Instance.new("PointLight", var2238)
+            var2252.Range = 15
+            var2252.Brightness = 5
+            var2252.Color = var2238.Color
+            game.Debris:AddItem(var2238, 8)
+            local var2258 = Instance.new("Part")
+            var2258.Size = Vector3.new(1, 1, 1)
+            var2258.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 60, 0)
+            var2258.Anchored = false
+            var2258.CanCollide = true
+            var2258.Material = Enum.Material.Neon
+            var2258.Color = Color3.fromHSV(1, 1, 1)
+            var2258.Parent = workspace
+            local var2272 = Instance.new("PointLight", var2258)
+            var2272.Range = 15
+            var2272.Brightness = 5
+            var2272.Color = var2258.Color
+            game.Debris:AddItem(var2258, 8)
+            local var2278 = Instance.new("Part")
+            var2278.Size = Vector3.new(1, 1, 1)
+            var2278.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(9, 69, 10)
+            var2278.Anchored = false
+            var2278.CanCollide = true
+            var2278.Material = Enum.Material.Neon
+            var2278.Color = Color3.fromHSV(1, 1, 1)
+            var2278.Parent = workspace
+            local var2292 = Instance.new("PointLight", var2278)
+            var2292.Range = 15
+            var2292.Brightness = 5
+            var2292.Color = var2278.Color
+            game.Debris:AddItem(var2278, 8)
+            local var2298 = Instance.new("Part")
+            var2298.Size = Vector3.new(1, 1, 1)
+            var2298.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-6, 59, -8)
+            var2298.Anchored = false
+            var2298.CanCollide = true
+            var2298.Material = Enum.Material.Neon
+            var2298.Color = Color3.fromHSV(1, 1, 1)
+            var2298.Parent = workspace
+            local var2312 = Instance.new("PointLight", var2298)
+            var2312.Range = 15
+            var2312.Brightness = 5
+            var2312.Color = var2298.Color
+            game.Debris:AddItem(var2298, 8)
+            local var2318 = Instance.new("Part")
+            var2318.Size = Vector3.new(1, 1, 1)
+            var2318.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-2, 68, 4)
+            var2318.Anchored = false
+            var2318.CanCollide = true
+            var2318.Material = Enum.Material.Neon
+            var2318.Color = Color3.fromHSV(1, 1, 1)
+            var2318.Parent = workspace
+            local var2332 = Instance.new("PointLight", var2318)
+            var2332.Range = 15
+            var2332.Brightness = 5
+            var2332.Color = var2318.Color
+            game.Debris:AddItem(var2318, 8)
+            local var2338 = Instance.new("Part")
+            var2338.Size = Vector3.new(1, 1, 1)
+            var2338.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(0, 50, 2)
+            var2338.Anchored = false
+            var2338.CanCollide = true
+            var2338.Material = Enum.Material.Neon
+            var2338.Color = Color3.fromHSV(1, 1, 1)
+            var2338.Parent = workspace
+            local var2352 = Instance.new("PointLight", var2338)
+            var2352.Range = 15
+            var2352.Brightness = 5
+            var2352.Color = var2338.Color
+            game.Debris:AddItem(var2338, 8)
+            local var2358 = Instance.new("Part")
+            var2358.Size = Vector3.new(1, 1, 1)
+            var2358.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-5, 51, -4)
+            var2358.Anchored = false
+            var2358.CanCollide = true
+            var2358.Material = Enum.Material.Neon
+            var2358.Color = Color3.fromHSV(1, 1, 1)
+            var2358.Parent = workspace
+            local var2372 = Instance.new("PointLight", var2358)
+            var2372.Range = 15
+            var2372.Brightness = 5
+            var2372.Color = var2358.Color
+            game.Debris:AddItem(var2358, 8)
+            local var2378 = Instance.new("Part")
+            var2378.Size = Vector3.new(1, 1, 1)
+            var2378.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(2, 67, 3)
+            var2378.Anchored = false
+            var2378.CanCollide = true
+            var2378.Material = Enum.Material.Neon
+            var2378.Color = Color3.fromHSV(1, 1, 1)
+            var2378.Parent = workspace
+            local var2392 = Instance.new("PointLight", var2378)
+            var2392.Range = 15
+            var2392.Brightness = 5
+            var2392.Color = var2378.Color
+            game.Debris:AddItem(var2378, 8)
+            local var2398 = Instance.new("Part")
+            var2398.Size = Vector3.new(1, 1, 1)
+            var2398.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-2, 62, 3)
+            var2398.Anchored = false
+            var2398.CanCollide = true
+            var2398.Material = Enum.Material.Neon
+            var2398.Color = Color3.fromHSV(1, 1, 1)
+            var2398.Parent = workspace
+            local var2412 = Instance.new("PointLight", var2398)
+            var2412.Range = 15
+            var2412.Brightness = 5
+            var2412.Color = var2398.Color
+            game.Debris:AddItem(var2398, 8)
+            local var2418 = Instance.new("Part")
+            var2418.Size = Vector3.new(1, 1, 1)
+            var2418.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 69, 5)
+            var2418.Anchored = false
+            var2418.CanCollide = true
+            var2418.Material = Enum.Material.Neon
+            var2418.Color = Color3.fromHSV(1, 1, 1)
+            var2418.Parent = workspace
+            local var2432 = Instance.new("PointLight", var2418)
+            var2432.Range = 15
+            var2432.Brightness = 5
+            var2432.Color = var2418.Color
+            game.Debris:AddItem(var2418, 8)
+            local var2438 = Instance.new("Part")
+            var2438.Size = Vector3.new(1, 1, 1)
+            var2438.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-3, 69, -6)
+            var2438.Anchored = false
+            var2438.CanCollide = true
+            var2438.Material = Enum.Material.Neon
+            var2438.Color = Color3.fromHSV(1, 1, 1)
+            var2438.Parent = workspace
+            local var2452 = Instance.new("PointLight", var2438)
+            var2452.Range = 15
+            var2452.Brightness = 5
+            var2452.Color = var2438.Color
+            game.Debris:AddItem(var2438, 8)
+            local var2458 = Instance.new("Part")
+            var2458.Size = Vector3.new(1, 1, 1)
+            var2458.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(4, 60, 4)
+            var2458.Anchored = false
+            var2458.CanCollide = true
+            var2458.Material = Enum.Material.Neon
+            var2458.Color = Color3.fromHSV(1, 1, 1)
+            var2458.Parent = workspace
+            local var2472 = Instance.new("PointLight", var2458)
+            var2472.Range = 15
+            var2472.Brightness = 5
+            var2472.Color = var2458.Color
+            game.Debris:AddItem(var2458, 8)
+            local var2478 = Instance.new("Part")
+            var2478.Size = Vector3.new(1, 1, 1)
+            var2478.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-7, 53, -3)
+            var2478.Anchored = false
+            var2478.CanCollide = true
+            var2478.Material = Enum.Material.Neon
+            var2478.Color = Color3.fromHSV(1, 1, 1)
+            var2478.Parent = workspace
+            local var2492 = Instance.new("PointLight", var2478)
+            var2492.Range = 15
+            var2492.Brightness = 5
+            var2492.Color = var2478.Color
+            game.Debris:AddItem(var2478, 8)
+            local var2498 = Instance.new("Part")
+            var2498.Size = Vector3.new(1, 1, 1)
+            var2498.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(0, 50, -3)
+            var2498.Anchored = false
+            var2498.CanCollide = true
+            var2498.Material = Enum.Material.Neon
+            var2498.Color = Color3.fromHSV(1, 1, 1)
+            var2498.Parent = workspace
+            local var2512 = Instance.new("PointLight", var2498)
+            var2512.Range = 15
+            var2512.Brightness = 5
+            var2512.Color = var2498.Color
+            game.Debris:AddItem(var2498, 8)
+            local var2518 = Instance.new("Part")
+            var2518.Size = Vector3.new(1, 1, 1)
+            var2518.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 52, 6)
+            var2518.Anchored = false
+            var2518.CanCollide = true
+            var2518.Material = Enum.Material.Neon
+            var2518.Color = Color3.fromHSV(1, 1, 1)
+            var2518.Parent = workspace
+            local var2532 = Instance.new("PointLight", var2518)
+            var2532.Range = 15
+            var2532.Brightness = 5
+            var2532.Color = var2518.Color
+            game.Debris:AddItem(var2518, 8)
+            local var2538 = Instance.new("Part")
+            var2538.Size = Vector3.new(1, 1, 1)
+            var2538.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-2, 68, -7)
+            var2538.Anchored = false
+            var2538.CanCollide = true
+            var2538.Material = Enum.Material.Neon
+            var2538.Color = Color3.fromHSV(1, 1, 1)
+            var2538.Parent = workspace
+            local var2552 = Instance.new("PointLight", var2538)
+            var2552.Range = 15
+            var2552.Brightness = 5
+            var2552.Color = var2538.Color
+            game.Debris:AddItem(var2538, 8)
+            local var2558 = Instance.new("Part")
+            var2558.Size = Vector3.new(1, 1, 1)
+            var2558.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-1, 68, -5)
+            var2558.Anchored = false
+            var2558.CanCollide = true
+            var2558.Material = Enum.Material.Neon
+            var2558.Color = Color3.fromHSV(1, 1, 1)
+            var2558.Parent = workspace
+            local var2572 = Instance.new("PointLight", var2558)
+            var2572.Range = 15
+            var2572.Brightness = 5
+            var2572.Color = var2558.Color
+            game.Debris:AddItem(var2558, 8)
+            local var2578 = Instance.new("Part")
+            var2578.Size = Vector3.new(1, 1, 1)
+            var2578.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(7, 66, 8)
+            var2578.Anchored = false
+            var2578.CanCollide = true
+            var2578.Material = Enum.Material.Neon
+            var2578.Color = Color3.fromHSV(1, 1, 1)
+            var2578.Parent = workspace
+            local var2592 = Instance.new("PointLight", var2578)
+            var2592.Range = 15
+            var2592.Brightness = 5
+            var2592.Color = var2578.Color
+            game.Debris:AddItem(var2578, 8)
+            local var2598 = Instance.new("Part")
+            var2598.Size = Vector3.new(1, 1, 1)
+            var2598.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-7, 63, -1)
+            var2598.Anchored = false
+            var2598.CanCollide = true
+            var2598.Material = Enum.Material.Neon
+            var2598.Color = Color3.fromHSV(1, 1, 1)
+            var2598.Parent = workspace
+            local var2612 = Instance.new("PointLight", var2598)
+            var2612.Range = 15
+            var2612.Brightness = 5
+            var2612.Color = var2598.Color
+            game.Debris:AddItem(var2598, 8)
+            local var2618 = Instance.new("Part")
+            var2618.Size = Vector3.new(1, 1, 1)
+            var2618.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-9, 66, 1)
+            var2618.Anchored = false
+            var2618.CanCollide = true
+            var2618.Material = Enum.Material.Neon
+            var2618.Color = Color3.fromHSV(1, 1, 1)
+            var2618.Parent = workspace
+            local var2632 = Instance.new("PointLight", var2618)
+            var2632.Range = 15
+            var2632.Brightness = 5
+            var2632.Color = var2618.Color
+            game.Debris:AddItem(var2618, 8)
+            local var2638 = Instance.new("Part")
+            var2638.Size = Vector3.new(1, 1, 1)
+            var2638.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-10, 67, -1)
+            var2638.Anchored = false
+            var2638.CanCollide = true
+            var2638.Material = Enum.Material.Neon
+            var2638.Color = Color3.fromHSV(1, 1, 1)
+            var2638.Parent = workspace
+            local var2652 = Instance.new("PointLight", var2638)
+            var2652.Range = 15
+            var2652.Brightness = 5
+            var2652.Color = var2638.Color
+            game.Debris:AddItem(var2638, 8)
+            local var2658 = Instance.new("Part")
+            var2658.Size = Vector3.new(1, 1, 1)
+            var2658.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(8, 63, 0)
+            var2658.Anchored = false
+            var2658.CanCollide = true
+            var2658.Material = Enum.Material.Neon
+            var2658.Color = Color3.fromHSV(1, 1, 1)
+            var2658.Parent = workspace
+            local var2672 = Instance.new("PointLight", var2658)
+            var2672.Range = 15
+            var2672.Brightness = 5
+            var2672.Color = var2658.Color
+            game.Debris:AddItem(var2658, 8)
+            local var2678 = Instance.new("Part")
+            var2678.Size = Vector3.new(1, 1, 1)
+            var2678.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(3, 64, 9)
+            var2678.Anchored = false
+            var2678.CanCollide = true
+            var2678.Material = Enum.Material.Neon
+            var2678.Color = Color3.fromHSV(1, 1, 1)
+            var2678.Parent = workspace
+            local var2692 = Instance.new("PointLight", var2678)
+            var2692.Range = 15
+            var2692.Brightness = 5
+            var2692.Color = var2678.Color
+            game.Debris:AddItem(var2678, 8)
+            local var2698 = Instance.new("Part")
+            var2698.Size = Vector3.new(1, 1, 1)
+            var2698.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(2, 50, -6)
+            var2698.Anchored = false
+            var2698.CanCollide = true
+            var2698.Material = Enum.Material.Neon
+            var2698.Color = Color3.fromHSV(1, 1, 1)
+            var2698.Parent = workspace
+            local var2712 = Instance.new("PointLight", var2698)
+            var2712.Range = 15
+            var2712.Brightness = 5
+            var2712.Color = var2698.Color
+            game.Debris:AddItem(var2698, 8)
+            local var2718 = Instance.new("Part")
+            var2718.Size = Vector3.new(1, 1, 1)
+            var2718.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(3, 50, 7)
+            var2718.Anchored = false
+            var2718.CanCollide = true
+            var2718.Material = Enum.Material.Neon
+            var2718.Color = Color3.fromHSV(1, 1, 1)
+            var2718.Parent = workspace
+            local var2732 = Instance.new("PointLight", var2718)
+            var2732.Range = 15
+            var2732.Brightness = 5
+            var2732.Color = var2718.Color
+            game.Debris:AddItem(var2718, 8)
+            local var2738 = Instance.new("Part")
+            var2738.Size = Vector3.new(1, 1, 1)
+            var2738.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(6, 67, -4)
+            var2738.Anchored = false
+            var2738.CanCollide = true
+            var2738.Material = Enum.Material.Neon
+            var2738.Color = Color3.fromHSV(1, 1, 1)
+            var2738.Parent = workspace
+            local var2752 = Instance.new("PointLight", var2738)
+            var2752.Range = 15
+            var2752.Brightness = 5
+            var2752.Color = var2738.Color
+            game.Debris:AddItem(var2738, 8)
+            local var2758 = Instance.new("Part")
+            var2758.Size = Vector3.new(1, 1, 1)
+            var2758.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(10, 67, 8)
+            var2758.Anchored = false
+            var2758.CanCollide = true
+            var2758.Material = Enum.Material.Neon
+            var2758.Color = Color3.fromHSV(1, 1, 1)
+            var2758.Parent = workspace
+            local var2772 = Instance.new("PointLight", var2758)
+            var2772.Range = 15
+            var2772.Brightness = 5
+            var2772.Color = var2758.Color
+            game.Debris:AddItem(var2758, 8)
+            local var2778 = Instance.new("Part")
+            var2778.Size = Vector3.new(1, 1, 1)
+            var2778.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(8, 56, -8)
+            var2778.Anchored = false
+            var2778.CanCollide = true
+            var2778.Material = Enum.Material.Neon
+            var2778.Color = Color3.fromHSV(1, 1, 1)
+            var2778.Parent = workspace
+            local var2792 = Instance.new("PointLight", var2778)
+            var2792.Range = 15
+            var2792.Brightness = 5
+            var2792.Color = var2778.Color
+            game.Debris:AddItem(var2778, 8)
+            local var2798 = Instance.new("Part")
+            var2798.Size = Vector3.new(1, 1, 1)
+            var2798.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-4, 50, 3)
+            var2798.Anchored = false
+            var2798.CanCollide = true
+            var2798.Material = Enum.Material.Neon
+            var2798.Color = Color3.fromHSV(1, 1, 1)
+            var2798.Parent = workspace
+            local var2812 = Instance.new("PointLight", var2798)
+            var2812.Range = 15
+            var2812.Brightness = 5
+            var2812.Color = var2798.Color
+            game.Debris:AddItem(var2798, 8)
+            local var2818 = Instance.new("Part")
+            var2818.Size = Vector3.new(1, 1, 1)
+            var2818.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(1, 60, 3)
+            var2818.Anchored = false
+            var2818.CanCollide = true
+            var2818.Material = Enum.Material.Neon
+            var2818.Color = Color3.fromHSV(1, 1, 1)
+            var2818.Parent = workspace
+            local var2832 = Instance.new("PointLight", var2818)
+            var2832.Range = 15
+            var2832.Brightness = 5
+            var2832.Color = var2818.Color
+            game.Debris:AddItem(var2818, 8)
+            local var2838 = Instance.new("Part")
+            var2838.Size = Vector3.new(1, 1, 1)
+            var2838.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(0, 70, 4)
+            var2838.Anchored = false
+            var2838.CanCollide = true
+            var2838.Material = Enum.Material.Neon
+            var2838.Color = Color3.fromHSV(1, 1, 1)
+            var2838.Parent = workspace
+            local var2852 = Instance.new("PointLight", var2838)
+            var2852.Range = 15
+            var2852.Brightness = 5
+            var2852.Color = var2838.Color
+            game.Debris:AddItem(var2838, 8)
+            local var2858 = Instance.new("Part")
+            var2858.Size = Vector3.new(1, 1, 1)
+            var2858.Position = val1392.Character.HumanoidRootPart.Position + Vector3.new(-2, 62, 9)
+            var2858.Anchored = false
+            var2858.CanCollide = true
+            var2858.Material = Enum.Material.Neon
+            var2858.Color = Color3.fromHSV(1, 1, 1)
+            var2858.Parent = workspace
+            local var2872 = Instance.new("PointLight", var2858)
+            var2872.Range = 15
+            var2872.Brightness = 5
+            var2872.Color = var2858.Color
+            game.Debris:AddItem(var2858, 8)
+        end
+    end)
+    local var2879 = Instance.new("Frame", var202)
+    var2879.Size = UDim2.new(1, -10, 0, 80)
+    var2879.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var2879)
+    local var2887 = Instance.new("TextLabel", var2879)
+    var2887.Text = "TITAN ALL"
+    var2887.Position = UDim2.new(0, 10, 0, 5)
+    var2887.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var2887.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var2887.Font = Enum.Font.GothamBold
+    var2887.TextScaled = true
+    var2887.BackgroundTransparency = 1
+    local var2897 = Instance.new("TextLabel", var2879)
+    var2897.Text = "Make all players giant size"
+    var2897.Position = UDim2.new(0, 10, 0.5, 0)
+    var2897.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var2897.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var2897.Font = Enum.Font.Gotham
+    var2897.TextScaled = true
+    var2897.BackgroundTransparency = 1
+    local var2907 = Instance.new("TextButton", var2879)
+    var2907.Text = "CLICK"
+    var2907.Size = UDim2.new(0, 100, 0, 50)
+    var2907.Position = UDim2.new(1, -110, 0.5, -25)
+    var2907.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var2907.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var2907.Font = Enum.Font.GothamBold
+    var2907.TextScaled = true
+    Instance.new("UICorner", var2907)
+    var2907.MouseButton1Click:Connect(function()
+        for k2923, val2923 in pairs(Players1:GetPlayers()) do
+            local _ = val2923.Character
+            val2923.Character:FindFirstChild("Humanoid")
+            local var2930 = val2923.Character:FindFirstChild("Humanoid")
+            var2930.HipHeight = var2930.HipHeight * 5
+            for k2935, val2935 in pairs(val2923.Character:GetChildren()) do
+            val2935:IsA("BasePart")
+            val2935.Size = val2935.Size * 5
+            val2935.Anchored = false
+        end
+        end
+    end)
+    local var2942 = Instance.new("Frame", var202)
+    var2942.Size = UDim2.new(1, -10, 0, 80)
+    var2942.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var2942)
+    local var2950 = Instance.new("TextLabel", var2942)
+    var2950.Text = "SMALL ALL"
+    var2950.Position = UDim2.new(0, 10, 0, 5)
+    var2950.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var2950.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var2950.Font = Enum.Font.GothamBold
+    var2950.TextScaled = true
+    var2950.BackgroundTransparency = 1
+    local var2960 = Instance.new("TextLabel", var2942)
+    var2960.Text = "small all player"
+    var2960.Position = UDim2.new(0, 10, 0.5, 0)
+    var2960.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var2960.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var2960.Font = Enum.Font.Gotham
+    var2960.TextScaled = true
+    var2960.BackgroundTransparency = 1
+    local var2970 = Instance.new("TextButton", var2942)
+    var2970.Text = "CLICK"
+    var2970.Size = UDim2.new(0, 100, 0, 50)
+    var2970.Position = UDim2.new(1, -110, 0.5, -25)
+    var2970.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var2970.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var2970.Font = Enum.Font.GothamBold
+    var2970.TextScaled = true
+    Instance.new("UICorner", var2970)
+    var2970.MouseButton1Click:Connect(function()
+        for k2986, val2986 in pairs(Players1:GetPlayers()) do
+            local _ = val2986.Character
+            val2986.Character:FindFirstChild("Humanoid")
+            local var2993 = val2986.Character:FindFirstChild("Humanoid")
+            var2993.HipHeight = var2993.HipHeight * 0.2
+            for k2998, val2998 in pairs(val2986.Character:GetChildren()) do
+            val2998:IsA("BasePart")
+            val2998.Size = val2998.Size * 0.2
+            val2998.Anchored = false
+        end
+        end
+    end)
+    local var3005 = Instance.new("Frame", var202)
+    var3005.Size = UDim2.new(1, -10, 0, 80)
+    var3005.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var3005)
+    local var3013 = Instance.new("TextLabel", var3005)
+    var3013.Text = "FALLING BOX"
+    var3013.Position = UDim2.new(0, 10, 0, 5)
+    var3013.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var3013.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var3013.Font = Enum.Font.GothamBold
+    var3013.TextScaled = true
+    var3013.BackgroundTransparency = 1
+    local var3023 = Instance.new("TextLabel", var3005)
+    var3023.Text = "Spawn 50-100 logo boxes above everyone like rain"
+    var3023.Position = UDim2.new(0, 10, 0.5, 0)
+    var3023.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var3023.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var3023.Font = Enum.Font.Gotham
+    var3023.TextScaled = true
+    var3023.BackgroundTransparency = 1
+    local var3033 = Instance.new("TextButton", var3005)
+    var3033.Text = "CLICK"
+    var3033.Size = UDim2.new(0, 100, 0, 50)
+    var3033.Position = UDim2.new(1, -110, 0.5, -25)
+    var3033.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var3033.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var3033.Font = Enum.Font.GothamBold
+    var3033.TextScaled = true
+    Instance.new("UICorner", var3033)
+    var3033.MouseButton1Click:Connect(function()
+        for k3049, val3049 in pairs(Players1:GetPlayers()) do
+            local _ = val3049.Character
+            val3049.Character:FindFirstChild("HumanoidRootPart")
+            local var3055 = Instance.new("Part")
+            var3055.Size = Vector3.new(5.2, 3, 4.8)
+            var3055.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(3, 59, 0)
+            var3055.Material = Enum.Material.Neon
+            var3055.Anchored = false
+            var3055.Parent = workspace
+            for k3068, val3068 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3070 = Instance.new("Decal")
+            var3070.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3070.Face = val3068
+            var3070.Parent = var3055
+        end
+        local var3072 = Instance.new("Part")
+        var3072.Size = Vector3.new(5.2, 3, 4.8)
+        var3072.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(3, 58, -9)
+        var3072.Material = Enum.Material.Neon
+        var3072.Anchored = false
+        var3072.Parent = workspace
+        for k3085, val3085 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3087 = Instance.new("Decal")
+            var3087.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3087.Face = val3085
+            var3087.Parent = var3072
+        end
+        local var3089 = Instance.new("Part")
+        var3089.Size = Vector3.new(5.2, 3, 4.8)
+        var3089.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-6, 59, 3)
+        var3089.Material = Enum.Material.Neon
+        var3089.Anchored = false
+        var3089.Parent = workspace
+        for k3102, val3102 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3104 = Instance.new("Decal")
+            var3104.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3104.Face = val3102
+            var3104.Parent = var3089
+        end
+        local var3106 = Instance.new("Part")
+        var3106.Size = Vector3.new(5.2, 3, 4.8)
+        var3106.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-3, 56, -4)
+        var3106.Material = Enum.Material.Neon
+        var3106.Anchored = false
+        var3106.Parent = workspace
+        for k3119, val3119 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3121 = Instance.new("Decal")
+            var3121.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3121.Face = val3119
+            var3121.Parent = var3106
+        end
+        local var3123 = Instance.new("Part")
+        var3123.Size = Vector3.new(5.2, 3, 4.8)
+        var3123.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-6, 55, 5)
+        var3123.Material = Enum.Material.Neon
+        var3123.Anchored = false
+        var3123.Parent = workspace
+        for k3136, val3136 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3138 = Instance.new("Decal")
+            var3138.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3138.Face = val3136
+            var3138.Parent = var3123
+        end
+        local var3140 = Instance.new("Part")
+        var3140.Size = Vector3.new(5.2, 3, 4.8)
+        var3140.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(2, 63, 8)
+        var3140.Material = Enum.Material.Neon
+        var3140.Anchored = false
+        var3140.Parent = workspace
+        for k3153, val3153 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3155 = Instance.new("Decal")
+            var3155.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3155.Face = val3153
+            var3155.Parent = var3140
+        end
+        local var3157 = Instance.new("Part")
+        var3157.Size = Vector3.new(5.2, 3, 4.8)
+        var3157.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(1, 62, 5)
+        var3157.Material = Enum.Material.Neon
+        var3157.Anchored = false
+        var3157.Parent = workspace
+        for k3170, val3170 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3172 = Instance.new("Decal")
+            var3172.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3172.Face = val3170
+            var3172.Parent = var3157
+        end
+        local var3174 = Instance.new("Part")
+        var3174.Size = Vector3.new(5.2, 3, 4.8)
+        var3174.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-5, 53, 10)
+        var3174.Material = Enum.Material.Neon
+        var3174.Anchored = false
+        var3174.Parent = workspace
+        for k3187, val3187 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3189 = Instance.new("Decal")
+            var3189.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3189.Face = val3187
+            var3189.Parent = var3174
+        end
+        local var3191 = Instance.new("Part")
+        var3191.Size = Vector3.new(5.2, 3, 4.8)
+        var3191.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(8, 50, -10)
+        var3191.Material = Enum.Material.Neon
+        var3191.Anchored = false
+        var3191.Parent = workspace
+        for k3204, val3204 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3206 = Instance.new("Decal")
+            var3206.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3206.Face = val3204
+            var3206.Parent = var3191
+        end
+        local var3208 = Instance.new("Part")
+        var3208.Size = Vector3.new(5.2, 3, 4.8)
+        var3208.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(4, 53, 9)
+        var3208.Material = Enum.Material.Neon
+        var3208.Anchored = false
+        var3208.Parent = workspace
+        for k3221, val3221 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3223 = Instance.new("Decal")
+            var3223.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3223.Face = val3221
+            var3223.Parent = var3208
+        end
+        local var3225 = Instance.new("Part")
+        var3225.Size = Vector3.new(5.2, 3, 4.8)
+        var3225.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(2, 55, 3)
+        var3225.Material = Enum.Material.Neon
+        var3225.Anchored = false
+        var3225.Parent = workspace
+        for k3238, val3238 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3240 = Instance.new("Decal")
+            var3240.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3240.Face = val3238
+            var3240.Parent = var3225
+        end
+        local var3242 = Instance.new("Part")
+        var3242.Size = Vector3.new(5.2, 3, 4.8)
+        var3242.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(10, 53, -3)
+        var3242.Material = Enum.Material.Neon
+        var3242.Anchored = false
+        var3242.Parent = workspace
+        for k3255, val3255 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3257 = Instance.new("Decal")
+            var3257.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3257.Face = val3255
+            var3257.Parent = var3242
+        end
+        local var3259 = Instance.new("Part")
+        var3259.Size = Vector3.new(5.2, 3, 4.8)
+        var3259.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(5, 66, -4)
+        var3259.Material = Enum.Material.Neon
+        var3259.Anchored = false
+        var3259.Parent = workspace
+        for k3272, val3272 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3274 = Instance.new("Decal")
+            var3274.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3274.Face = val3272
+            var3274.Parent = var3259
+        end
+        local var3276 = Instance.new("Part")
+        var3276.Size = Vector3.new(5.2, 3, 4.8)
+        var3276.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(1, 50, 8)
+        var3276.Material = Enum.Material.Neon
+        var3276.Anchored = false
+        var3276.Parent = workspace
+        for k3289, val3289 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3291 = Instance.new("Decal")
+            var3291.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3291.Face = val3289
+            var3291.Parent = var3276
+        end
+        local var3293 = Instance.new("Part")
+        var3293.Size = Vector3.new(5.2, 3, 4.8)
+        var3293.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-7, 61, -7)
+        var3293.Material = Enum.Material.Neon
+        var3293.Anchored = false
+        var3293.Parent = workspace
+        for k3306, val3306 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3308 = Instance.new("Decal")
+            var3308.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3308.Face = val3306
+            var3308.Parent = var3293
+        end
+        local var3310 = Instance.new("Part")
+        var3310.Size = Vector3.new(5.2, 3, 4.8)
+        var3310.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(4, 52, 2)
+        var3310.Material = Enum.Material.Neon
+        var3310.Anchored = false
+        var3310.Parent = workspace
+        for k3323, val3323 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3325 = Instance.new("Decal")
+            var3325.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3325.Face = val3323
+            var3325.Parent = var3310
+        end
+        local var3327 = Instance.new("Part")
+        var3327.Size = Vector3.new(5.2, 3, 4.8)
+        var3327.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(8, 51, -8)
+        var3327.Material = Enum.Material.Neon
+        var3327.Anchored = false
+        var3327.Parent = workspace
+        for k3340, val3340 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3342 = Instance.new("Decal")
+            var3342.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3342.Face = val3340
+            var3342.Parent = var3327
+        end
+        local var3344 = Instance.new("Part")
+        var3344.Size = Vector3.new(5.2, 3, 4.8)
+        var3344.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(7, 64, 10)
+        var3344.Material = Enum.Material.Neon
+        var3344.Anchored = false
+        var3344.Parent = workspace
+        for k3357, val3357 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3359 = Instance.new("Decal")
+            var3359.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3359.Face = val3357
+            var3359.Parent = var3344
+        end
+        local var3361 = Instance.new("Part")
+        var3361.Size = Vector3.new(5.2, 3, 4.8)
+        var3361.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-9, 63, -1)
+        var3361.Material = Enum.Material.Neon
+        var3361.Anchored = false
+        var3361.Parent = workspace
+        for k3374, val3374 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3376 = Instance.new("Decal")
+            var3376.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3376.Face = val3374
+            var3376.Parent = var3361
+        end
+        local var3378 = Instance.new("Part")
+        var3378.Size = Vector3.new(5.2, 3, 4.8)
+        var3378.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-2, 56, 4)
+        var3378.Material = Enum.Material.Neon
+        var3378.Anchored = false
+        var3378.Parent = workspace
+        for k3391, val3391 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3393 = Instance.new("Decal")
+            var3393.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3393.Face = val3391
+            var3393.Parent = var3378
+        end
+        local var3395 = Instance.new("Part")
+        var3395.Size = Vector3.new(5.2, 3, 4.8)
+        var3395.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-9, 55, -8)
+        var3395.Material = Enum.Material.Neon
+        var3395.Anchored = false
+        var3395.Parent = workspace
+        for k3408, val3408 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3410 = Instance.new("Decal")
+            var3410.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3410.Face = val3408
+            var3410.Parent = var3395
+        end
+        local var3412 = Instance.new("Part")
+        var3412.Size = Vector3.new(5.2, 3, 4.8)
+        var3412.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(3, 58, -5)
+        var3412.Material = Enum.Material.Neon
+        var3412.Anchored = false
+        var3412.Parent = workspace
+        for k3425, val3425 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3427 = Instance.new("Decal")
+            var3427.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3427.Face = val3425
+            var3427.Parent = var3412
+        end
+        local var3429 = Instance.new("Part")
+        var3429.Size = Vector3.new(5.2, 3, 4.8)
+        var3429.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-8, 51, 6)
+        var3429.Material = Enum.Material.Neon
+        var3429.Anchored = false
+        var3429.Parent = workspace
+        for k3442, val3442 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3444 = Instance.new("Decal")
+            var3444.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3444.Face = val3442
+            var3444.Parent = var3429
+        end
+        local var3446 = Instance.new("Part")
+        var3446.Size = Vector3.new(5.2, 3, 4.8)
+        var3446.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(6, 56, 8)
+        var3446.Material = Enum.Material.Neon
+        var3446.Anchored = false
+        var3446.Parent = workspace
+        for k3459, val3459 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3461 = Instance.new("Decal")
+            var3461.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3461.Face = val3459
+            var3461.Parent = var3446
+        end
+        local var3463 = Instance.new("Part")
+        var3463.Size = Vector3.new(5.2, 3, 4.8)
+        var3463.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-3, 65, -6)
+        var3463.Material = Enum.Material.Neon
+        var3463.Anchored = false
+        var3463.Parent = workspace
+        for k3476, val3476 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3478 = Instance.new("Decal")
+            var3478.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3478.Face = val3476
+            var3478.Parent = var3463
+        end
+        local var3480 = Instance.new("Part")
+        var3480.Size = Vector3.new(5.2, 3, 4.8)
+        var3480.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-2, 69, 0)
+        var3480.Material = Enum.Material.Neon
+        var3480.Anchored = false
+        var3480.Parent = workspace
+        for k3493, val3493 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3495 = Instance.new("Decal")
+            var3495.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3495.Face = val3493
+            var3495.Parent = var3480
+        end
+        local var3497 = Instance.new("Part")
+        var3497.Size = Vector3.new(5.2, 3, 4.8)
+        var3497.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(5, 63, -9)
+        var3497.Material = Enum.Material.Neon
+        var3497.Anchored = false
+        var3497.Parent = workspace
+        for k3510, val3510 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3512 = Instance.new("Decal")
+            var3512.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3512.Face = val3510
+            var3512.Parent = var3497
+        end
+        local var3514 = Instance.new("Part")
+        var3514.Size = Vector3.new(5.2, 3, 4.8)
+        var3514.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-3, 52, 4)
+        var3514.Material = Enum.Material.Neon
+        var3514.Anchored = false
+        var3514.Parent = workspace
+        for k3527, val3527 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3529 = Instance.new("Decal")
+            var3529.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3529.Face = val3527
+            var3529.Parent = var3514
+        end
+        local var3531 = Instance.new("Part")
+        var3531.Size = Vector3.new(5.2, 3, 4.8)
+        var3531.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-9, 63, -9)
+        var3531.Material = Enum.Material.Neon
+        var3531.Anchored = false
+        var3531.Parent = workspace
+        for k3544, val3544 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3546 = Instance.new("Decal")
+            var3546.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3546.Face = val3544
+            var3546.Parent = var3531
+        end
+        local var3548 = Instance.new("Part")
+        var3548.Size = Vector3.new(5.2, 3, 4.8)
+        var3548.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-5, 64, -9)
+        var3548.Material = Enum.Material.Neon
+        var3548.Anchored = false
+        var3548.Parent = workspace
+        for k3561, val3561 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3563 = Instance.new("Decal")
+            var3563.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3563.Face = val3561
+            var3563.Parent = var3548
+        end
+        local var3565 = Instance.new("Part")
+        var3565.Size = Vector3.new(5.2, 3, 4.8)
+        var3565.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(7, 56, -6)
+        var3565.Material = Enum.Material.Neon
+        var3565.Anchored = false
+        var3565.Parent = workspace
+        for k3578, val3578 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3580 = Instance.new("Decal")
+            var3580.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3580.Face = val3578
+            var3580.Parent = var3565
+        end
+        local var3582 = Instance.new("Part")
+        var3582.Size = Vector3.new(5.2, 3, 4.8)
+        var3582.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-5, 54, -10)
+        var3582.Material = Enum.Material.Neon
+        var3582.Anchored = false
+        var3582.Parent = workspace
+        for k3595, val3595 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3597 = Instance.new("Decal")
+            var3597.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3597.Face = val3595
+            var3597.Parent = var3582
+        end
+        local var3599 = Instance.new("Part")
+        var3599.Size = Vector3.new(5.2, 3, 4.8)
+        var3599.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-2, 58, -10)
+        var3599.Material = Enum.Material.Neon
+        var3599.Anchored = false
+        var3599.Parent = workspace
+        for k3612, val3612 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3614 = Instance.new("Decal")
+            var3614.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3614.Face = val3612
+            var3614.Parent = var3599
+        end
+        local var3616 = Instance.new("Part")
+        var3616.Size = Vector3.new(5.2, 3, 4.8)
+        var3616.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-9, 70, 9)
+        var3616.Material = Enum.Material.Neon
+        var3616.Anchored = false
+        var3616.Parent = workspace
+        for k3629, val3629 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3631 = Instance.new("Decal")
+            var3631.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3631.Face = val3629
+            var3631.Parent = var3616
+        end
+        local var3633 = Instance.new("Part")
+        var3633.Size = Vector3.new(5.2, 3, 4.8)
+        var3633.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(2, 53, 1)
+        var3633.Material = Enum.Material.Neon
+        var3633.Anchored = false
+        var3633.Parent = workspace
+        for k3646, val3646 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3648 = Instance.new("Decal")
+            var3648.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3648.Face = val3646
+            var3648.Parent = var3633
+        end
+        local var3650 = Instance.new("Part")
+        var3650.Size = Vector3.new(5.2, 3, 4.8)
+        var3650.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-10, 59, -6)
+        var3650.Material = Enum.Material.Neon
+        var3650.Anchored = false
+        var3650.Parent = workspace
+        for k3663, val3663 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3665 = Instance.new("Decal")
+            var3665.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3665.Face = val3663
+            var3665.Parent = var3650
+        end
+        local var3667 = Instance.new("Part")
+        var3667.Size = Vector3.new(5.2, 3, 4.8)
+        var3667.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(2, 61, -5)
+        var3667.Material = Enum.Material.Neon
+        var3667.Anchored = false
+        var3667.Parent = workspace
+        for k3680, val3680 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3682 = Instance.new("Decal")
+            var3682.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3682.Face = val3680
+            var3682.Parent = var3667
+        end
+        local var3684 = Instance.new("Part")
+        var3684.Size = Vector3.new(5.2, 3, 4.8)
+        var3684.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(10, 68, 9)
+        var3684.Material = Enum.Material.Neon
+        var3684.Anchored = false
+        var3684.Parent = workspace
+        for k3697, val3697 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3699 = Instance.new("Decal")
+            var3699.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3699.Face = val3697
+            var3699.Parent = var3684
+        end
+        local var3701 = Instance.new("Part")
+        var3701.Size = Vector3.new(5.2, 3, 4.8)
+        var3701.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-1, 54, -3)
+        var3701.Material = Enum.Material.Neon
+        var3701.Anchored = false
+        var3701.Parent = workspace
+        for k3714, val3714 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3716 = Instance.new("Decal")
+            var3716.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3716.Face = val3714
+            var3716.Parent = var3701
+        end
+        local var3718 = Instance.new("Part")
+        var3718.Size = Vector3.new(5.2, 3, 4.8)
+        var3718.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(7, 58, -1)
+        var3718.Material = Enum.Material.Neon
+        var3718.Anchored = false
+        var3718.Parent = workspace
+        for k3731, val3731 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3733 = Instance.new("Decal")
+            var3733.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3733.Face = val3731
+            var3733.Parent = var3718
+        end
+        local var3735 = Instance.new("Part")
+        var3735.Size = Vector3.new(5.2, 3, 4.8)
+        var3735.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(0, 59, -8)
+        var3735.Material = Enum.Material.Neon
+        var3735.Anchored = false
+        var3735.Parent = workspace
+        for k3748, val3748 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3750 = Instance.new("Decal")
+            var3750.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3750.Face = val3748
+            var3750.Parent = var3735
+        end
+        local var3752 = Instance.new("Part")
+        var3752.Size = Vector3.new(5.2, 3, 4.8)
+        var3752.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-10, 62, 2)
+        var3752.Material = Enum.Material.Neon
+        var3752.Anchored = false
+        var3752.Parent = workspace
+        for k3765, val3765 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3767 = Instance.new("Decal")
+            var3767.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3767.Face = val3765
+            var3767.Parent = var3752
+        end
+        local var3769 = Instance.new("Part")
+        var3769.Size = Vector3.new(5.2, 3, 4.8)
+        var3769.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-1, 62, -4)
+        var3769.Material = Enum.Material.Neon
+        var3769.Anchored = false
+        var3769.Parent = workspace
+        for k3782, val3782 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3784 = Instance.new("Decal")
+            var3784.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3784.Face = val3782
+            var3784.Parent = var3769
+        end
+        local var3786 = Instance.new("Part")
+        var3786.Size = Vector3.new(5.2, 3, 4.8)
+        var3786.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(6, 54, -9)
+        var3786.Material = Enum.Material.Neon
+        var3786.Anchored = false
+        var3786.Parent = workspace
+        for k3799, val3799 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3801 = Instance.new("Decal")
+            var3801.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3801.Face = val3799
+            var3801.Parent = var3786
+        end
+        local var3803 = Instance.new("Part")
+        var3803.Size = Vector3.new(5.2, 3, 4.8)
+        var3803.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(8, 67, -10)
+        var3803.Material = Enum.Material.Neon
+        var3803.Anchored = false
+        var3803.Parent = workspace
+        for k3816, val3816 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3818 = Instance.new("Decal")
+            var3818.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3818.Face = val3816
+            var3818.Parent = var3803
+        end
+        local var3820 = Instance.new("Part")
+        var3820.Size = Vector3.new(5.2, 3, 4.8)
+        var3820.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(6, 54, -1)
+        var3820.Material = Enum.Material.Neon
+        var3820.Anchored = false
+        var3820.Parent = workspace
+        for k3833, val3833 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3835 = Instance.new("Decal")
+            var3835.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3835.Face = val3833
+            var3835.Parent = var3820
+        end
+        local var3837 = Instance.new("Part")
+        var3837.Size = Vector3.new(5.2, 3, 4.8)
+        var3837.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(0, 64, -5)
+        var3837.Material = Enum.Material.Neon
+        var3837.Anchored = false
+        var3837.Parent = workspace
+        for k3850, val3850 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3852 = Instance.new("Decal")
+            var3852.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3852.Face = val3850
+            var3852.Parent = var3837
+        end
+        local var3854 = Instance.new("Part")
+        var3854.Size = Vector3.new(5.2, 3, 4.8)
+        var3854.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-4, 61, 10)
+        var3854.Material = Enum.Material.Neon
+        var3854.Anchored = false
+        var3854.Parent = workspace
+        for k3867, val3867 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3869 = Instance.new("Decal")
+            var3869.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3869.Face = val3867
+            var3869.Parent = var3854
+        end
+        local var3871 = Instance.new("Part")
+        var3871.Size = Vector3.new(5.2, 3, 4.8)
+        var3871.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(4, 64, -3)
+        var3871.Material = Enum.Material.Neon
+        var3871.Anchored = false
+        var3871.Parent = workspace
+        for k3884, val3884 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3886 = Instance.new("Decal")
+            var3886.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3886.Face = val3884
+            var3886.Parent = var3871
+        end
+        local var3888 = Instance.new("Part")
+        var3888.Size = Vector3.new(5.2, 3, 4.8)
+        var3888.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-7, 51, 9)
+        var3888.Material = Enum.Material.Neon
+        var3888.Anchored = false
+        var3888.Parent = workspace
+        for k3901, val3901 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3903 = Instance.new("Decal")
+            var3903.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3903.Face = val3901
+            var3903.Parent = var3888
+        end
+        local var3905 = Instance.new("Part")
+        var3905.Size = Vector3.new(5.2, 3, 4.8)
+        var3905.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-10, 61, -6)
+        var3905.Material = Enum.Material.Neon
+        var3905.Anchored = false
+        var3905.Parent = workspace
+        for k3918, val3918 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3920 = Instance.new("Decal")
+            var3920.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3920.Face = val3918
+            var3920.Parent = var3905
+        end
+        local var3922 = Instance.new("Part")
+        var3922.Size = Vector3.new(5.2, 3, 4.8)
+        var3922.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(3, 58, 9)
+        var3922.Material = Enum.Material.Neon
+        var3922.Anchored = false
+        var3922.Parent = workspace
+        for k3935, val3935 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3937 = Instance.new("Decal")
+            var3937.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3937.Face = val3935
+            var3937.Parent = var3922
+        end
+        local var3939 = Instance.new("Part")
+        var3939.Size = Vector3.new(5.2, 3, 4.8)
+        var3939.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-10, 58, 1)
+        var3939.Material = Enum.Material.Neon
+        var3939.Anchored = false
+        var3939.Parent = workspace
+        for k3952, val3952 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3954 = Instance.new("Decal")
+            var3954.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3954.Face = val3952
+            var3954.Parent = var3939
+        end
+        local var3956 = Instance.new("Part")
+        var3956.Size = Vector3.new(5.2, 3, 4.8)
+        var3956.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(9, 50, -2)
+        var3956.Material = Enum.Material.Neon
+        var3956.Anchored = false
+        var3956.Parent = workspace
+        for k3969, val3969 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3971 = Instance.new("Decal")
+            var3971.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3971.Face = val3969
+            var3971.Parent = var3956
+        end
+        local var3973 = Instance.new("Part")
+        var3973.Size = Vector3.new(5.2, 3, 4.8)
+        var3973.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(1, 68, 10)
+        var3973.Material = Enum.Material.Neon
+        var3973.Anchored = false
+        var3973.Parent = workspace
+        for k3986, val3986 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var3988 = Instance.new("Decal")
+            var3988.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var3988.Face = val3986
+            var3988.Parent = var3973
+        end
+        local var3990 = Instance.new("Part")
+        var3990.Size = Vector3.new(5.2, 3, 4.8)
+        var3990.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(9, 57, -5)
+        var3990.Material = Enum.Material.Neon
+        var3990.Anchored = false
+        var3990.Parent = workspace
+        for k4003, val4003 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4005 = Instance.new("Decal")
+            var4005.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4005.Face = val4003
+            var4005.Parent = var3990
+        end
+        local var4007 = Instance.new("Part")
+        var4007.Size = Vector3.new(5.2, 3, 4.8)
+        var4007.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(4, 63, -7)
+        var4007.Material = Enum.Material.Neon
+        var4007.Anchored = false
+        var4007.Parent = workspace
+        for k4020, val4020 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4022 = Instance.new("Decal")
+            var4022.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4022.Face = val4020
+            var4022.Parent = var4007
+        end
+        local var4024 = Instance.new("Part")
+        var4024.Size = Vector3.new(5.2, 3, 4.8)
+        var4024.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(10, 55, 3)
+        var4024.Material = Enum.Material.Neon
+        var4024.Anchored = false
+        var4024.Parent = workspace
+        for k4037, val4037 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4039 = Instance.new("Decal")
+            var4039.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4039.Face = val4037
+            var4039.Parent = var4024
+        end
+        local var4041 = Instance.new("Part")
+        var4041.Size = Vector3.new(5.2, 3, 4.8)
+        var4041.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-9, 52, 0)
+        var4041.Material = Enum.Material.Neon
+        var4041.Anchored = false
+        var4041.Parent = workspace
+        for k4054, val4054 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4056 = Instance.new("Decal")
+            var4056.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4056.Face = val4054
+            var4056.Parent = var4041
+        end
+        local var4058 = Instance.new("Part")
+        var4058.Size = Vector3.new(5.2, 3, 4.8)
+        var4058.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(6, 52, -9)
+        var4058.Material = Enum.Material.Neon
+        var4058.Anchored = false
+        var4058.Parent = workspace
+        for k4071, val4071 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4073 = Instance.new("Decal")
+            var4073.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4073.Face = val4071
+            var4073.Parent = var4058
+        end
+        local var4075 = Instance.new("Part")
+        var4075.Size = Vector3.new(5.2, 3, 4.8)
+        var4075.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-7, 62, 8)
+        var4075.Material = Enum.Material.Neon
+        var4075.Anchored = false
+        var4075.Parent = workspace
+        for k4088, val4088 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4090 = Instance.new("Decal")
+            var4090.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4090.Face = val4088
+            var4090.Parent = var4075
+        end
+        local var4092 = Instance.new("Part")
+        var4092.Size = Vector3.new(5.2, 3, 4.8)
+        var4092.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(7, 54, 0)
+        var4092.Material = Enum.Material.Neon
+        var4092.Anchored = false
+        var4092.Parent = workspace
+        for k4105, val4105 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4107 = Instance.new("Decal")
+            var4107.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4107.Face = val4105
+            var4107.Parent = var4092
+        end
+        local var4109 = Instance.new("Part")
+        var4109.Size = Vector3.new(5.2, 3, 4.8)
+        var4109.Position = val3049.Character.HumanoidRootPart.Position + Vector3.new(-9, 70, 9)
+        var4109.Material = Enum.Material.Neon
+        var4109.Anchored = false
+        var4109.Parent = workspace
+        for k4122, val4122 in ipairs(Enum.NormalId:GetEnumItems()) do
+            local var4124 = Instance.new("Decal")
+            var4124.Texture = "http://www.roblox.com/asset/?id=71753429834837"
+            var4124.Face = val4122
+            var4124.Parent = var4109
+        end
+        end
+    end)
+    local var4127 = Instance.new("Frame", var202)
+    var4127.Size = UDim2.new(1, -10, 0, 80)
+    var4127.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var4127)
+    local var4135 = Instance.new("TextLabel", var4127)
+    var4135.Text = "13stCripz SABOG TENGA"
+    var4135.Position = UDim2.new(0, 10, 0, 5)
+    var4135.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4135.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4135.Font = Enum.Font.GothamBold
+    var4135.TextScaled = true
+    var4135.BackgroundTransparency = 1
+    local var4145 = Instance.new("TextLabel", var4127)
+    var4145.Text = "Plays SABOG TENGA"
+    var4145.Position = UDim2.new(0, 10, 0.5, 0)
+    var4145.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4145.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var4145.Font = Enum.Font.Gotham
+    var4145.TextScaled = true
+    var4145.BackgroundTransparency = 1
+    local var4155 = Instance.new("TextButton", var4127)
+    var4155.Text = "CLICK"
+    var4155.Size = UDim2.new(0, 100, 0, 50)
+    var4155.Position = UDim2.new(1, -110, 0.5, -25)
+    var4155.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var4155.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4155.Font = Enum.Font.GothamBold
+    var4155.TextScaled = true
+    Instance.new("UICorner", var4155)
+    var4155.MouseButton1Click:Connect(function()
+        for k4172, val4172 in pairs(game:GetService("Players"):GetPlayers()) do
+            local var4176 = Instance.new("Sound")
+            var4176.SoundId = "rbxassetid://90905388192102"
+            var4176.Volume = 10
+            var4176.PlaybackSpeed = 1
+            var4176.Parent = val4172:FindFirstChild("PlayerGui")
+            var4176:Play()
+            var4176.Ended:Connect(function()
+                var4176:Destroy()
+        end)
+            delay(20, function()
+                local _ = var4176.Parent
+                var4176:Destroy()
+        end)
+        end
+    end)
+    local var4190 = Instance.new("Frame", var202)
+    var4190.Size = UDim2.new(1, -10, 0, 80)
+    var4190.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var4190)
+    local var4198 = Instance.new("TextLabel", var4190)
+    var4198.Text = "13stCripz BUONG BANSA"
+    var4198.Position = UDim2.new(0, 10, 0, 5)
+    var4198.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4198.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4198.Font = Enum.Font.GothamBold
+    var4198.TextScaled = true
+    var4198.BackgroundTransparency = 1
+    local var4208 = Instance.new("TextLabel", var4190)
+    var4208.Text = "Plays BUONG BANSA"
+    var4208.Position = UDim2.new(0, 10, 0.5, 0)
+    var4208.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4208.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var4208.Font = Enum.Font.Gotham
+    var4208.TextScaled = true
+    var4208.BackgroundTransparency = 1
+    local var4218 = Instance.new("TextButton", var4190)
+    var4218.Text = "CLICK"
+    var4218.Size = UDim2.new(0, 100, 0, 50)
+    var4218.Position = UDim2.new(1, -110, 0.5, -25)
+    var4218.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var4218.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4218.Font = Enum.Font.GothamBold
+    var4218.TextScaled = true
+    Instance.new("UICorner", var4218)
+    var4218.MouseButton1Click:Connect(function()
+        for k4235, val4235 in pairs(game:GetService("Players"):GetPlayers()) do
+            local var4239 = Instance.new("Sound")
+            var4239.SoundId = "rbxassetid://5807190725"
+            var4239.Volume = 10
+            var4239.PlaybackSpeed = 1
+            var4239.Parent = val4235:FindFirstChild("PlayerGui")
+            var4239:Play()
+            var4239.Ended:Connect(function()
+                var4239:Destroy()
+        end)
+            delay(20, function()
+                local _ = var4239.Parent
+                var4239:Destroy()
+        end)
+        end
+    end)
+    local var4253 = Instance.new("Frame", var202)
+    var4253.Size = UDim2.new(1, -10, 0, 80)
+    var4253.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var4253)
+    local var4261 = Instance.new("TextLabel", var4253)
+    var4261.Text = "13stCripz HAHAHAHA GAGO"
+    var4261.Position = UDim2.new(0, 10, 0, 5)
+    var4261.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4261.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4261.Font = Enum.Font.GothamBold
+    var4261.TextScaled = true
+    var4261.BackgroundTransparency = 1
+    local var4271 = Instance.new("TextLabel", var4253)
+    var4271.Text = "Plays HAHAHAHA GAGO"
+    var4271.Position = UDim2.new(0, 10, 0.5, 0)
+    var4271.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4271.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var4271.Font = Enum.Font.Gotham
+    var4271.TextScaled = true
+    var4271.BackgroundTransparency = 1
+    local var4281 = Instance.new("TextButton", var4253)
+    var4281.Text = "CLICK"
+    var4281.Size = UDim2.new(0, 100, 0, 50)
+    var4281.Position = UDim2.new(1, -110, 0.5, -25)
+    var4281.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var4281.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4281.Font = Enum.Font.GothamBold
+    var4281.TextScaled = true
+    Instance.new("UICorner", var4281)
+    var4281.MouseButton1Click:Connect(function()
+        for k4298, val4298 in pairs(game:GetService("Players"):GetPlayers()) do
+            local var4302 = Instance.new("Sound")
+            var4302.SoundId = "rbxassetid://1400125454"
+            var4302.Volume = 10
+            var4302.PlaybackSpeed = 1
+            var4302.Parent = val4298:FindFirstChild("PlayerGui")
+            var4302:Play()
+            var4302.Ended:Connect(function()
+                var4302:Destroy()
+        end)
+            delay(20, function()
+                local _ = var4302.Parent
+                var4302:Destroy()
+        end)
+        end
+    end)
+    local var4316 = Instance.new("Frame", var202)
+    var4316.Size = UDim2.new(1, -10, 0, 80)
+    var4316.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var4316)
+    local var4324 = Instance.new("TextLabel", var4316)
+    var4324.Text = "13stCripz JEPOY"
+    var4324.Position = UDim2.new(0, 10, 0, 5)
+    var4324.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4324.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4324.Font = Enum.Font.GothamBold
+    var4324.TextScaled = true
+    var4324.BackgroundTransparency = 1
+    local var4334 = Instance.new("TextLabel", var4316)
+    var4334.Text = "Plays Jepoy"
+    var4334.Position = UDim2.new(0, 10, 0.5, 0)
+    var4334.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4334.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var4334.Font = Enum.Font.Gotham
+    var4334.TextScaled = true
+    var4334.BackgroundTransparency = 1
+    local var4344 = Instance.new("TextButton", var4316)
+    var4344.Text = "CLICK"
+    var4344.Size = UDim2.new(0, 100, 0, 50)
+    var4344.Position = UDim2.new(1, -110, 0.5, -25)
+    var4344.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var4344.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4344.Font = Enum.Font.GothamBold
+    var4344.TextScaled = true
+    Instance.new("UICorner", var4344)
+    var4344.MouseButton1Click:Connect(function()
+        for k4361, val4361 in pairs(game:GetService("Players"):GetPlayers()) do
+            local var4365 = Instance.new("Sound")
+            var4365.SoundId = "rbxassetid://752956683"
+            var4365.Volume = 10
+            var4365.PlaybackSpeed = 1
+            var4365.Parent = val4361:FindFirstChild("PlayerGui")
+            var4365:Play()
+            var4365.Ended:Connect(function()
+                var4365:Destroy()
+        end)
+            delay(20, function()
+                local _ = var4365.Parent
+                var4365:Destroy()
+        end)
+        end
+    end)
+    local var4379 = Instance.new("Frame", var202)
+    var4379.Size = UDim2.new(1, -10, 0, 80)
+    var4379.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
+    Instance.new("UICorner", var4379)
+    local var4387 = Instance.new("TextLabel", var4379)
+    var4387.Text = "13stCripz GROW A GARDEN"
+    var4387.Position = UDim2.new(0, 10, 0, 5)
+    var4387.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4387.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4387.Font = Enum.Font.GothamBold
+    var4387.TextScaled = true
+    var4387.BackgroundTransparency = 1
+    local var4397 = Instance.new("TextLabel", var4379)
+    var4397.Text = "Plays 'Morning Mood' from Grow a Garden"
+    var4397.Position = UDim2.new(0, 10, 0.5, 0)
+    var4397.Size = UDim2.new(0.7, 0, 0.4, 0)
+    var4397.TextColor3 = Color3.fromRGB(200, 200, 200)
+    var4397.Font = Enum.Font.Gotham
+    var4397.TextScaled = true
+    var4397.BackgroundTransparency = 1
+    local var4407 = Instance.new("TextButton", var4379)
+    var4407.Text = "CLICK"
+    var4407.Size = UDim2.new(0, 100, 0, 50)
+    var4407.Position = UDim2.new(1, -110, 0.5, -25)
+    var4407.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    var4407.TextColor3 = Color3.fromRGB(255, 255, 255)
+    var4407.Font = Enum.Font.GothamBold
+    var4407.TextScaled = true
+    Instance.new("UICorner", var4407)
+    var4407.MouseButton1Click:Connect(function()
+        for k4424, val4424 in pairs(game:GetService("Players"):GetPlayers()) do
+            local var4428 = Instance.new("Sound")
+            var4428.SoundId = "rbxassetid://1846088038"
+            var4428.Volume = 10
+            var4428.PlaybackSpeed = 1
+            var4428.Parent = val4424:FindFirstChild("PlayerGui")
+            var4428:Play()
+            var4428.Ended:Connect(function()
+                var4428:Destroy()
+        end)
+            delay(20, function()
+                local _ = var4428.Parent
+                var4428:Destroy()
+        end)
+        end
+    end)
+    var21.MouseButton1Click:Connect(function()
+        local _ = var27.Visible
+        var27.Visible = false
+    end)
+end)
